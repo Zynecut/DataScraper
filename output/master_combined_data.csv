@@ -1,0 +1,560 @@
+Saksnr.;Næringstype;Kundens referanse;Tilknytningsansvarlig.Tilknytningsansvarlig;Stasjoner.Områdeplan;Statnetts stasjon navn;Dato - Planlagt tilknytning ved bestillingstidspunkt;Sluttkunde;Statnetts kunde;Dato - moden bestilling fra sluttkunde;Stasjoner.Prisområde2;Sum(Saker.Kapasitet i kø);Segment;DataType;Dato - reservert kapasitet;Planlagt dato for tilknytning ved reservasjonstidspunkt;Saksnr;Reservert kapasitet (MW)
+21/00445;Vann;;Magnus Tennøe;Bergen og Haugalandet;Nesflaten;30.03.2032;LYSE KRAFT DA;Lyse Kraft DA;06.11.2023;NO2;280,2;Forbruk;Kapasitet i Kø;;;;
+22/00751;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;30.12.2025;Småkraft under Breheim Nett;Linja AS;;NO5;13,3;Forbruk;Kapasitet i Kø;;;;
+23/00816;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;31.12.2027;Fred. Olsen Renewables AS;Lede AS;18.11.2024;NO2;44;Forbruk;Kapasitet i Kø;;;;
+23/00827;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Nedre Vinstra;29.09.2026;Gudbrandsdalen Energi Fornybar AS;Vevig As;17.05.2022;NO1;6,3;Forbruk;Kapasitet i Kø;;;;
+23/00849;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;31.07.2024;Differ Energy AS;Elvia As;05.12.2022;NO1;5;Forbruk;Kapasitet i Kø;;;;
+23/00852;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2026;Energeia AS;Elvia As;21.06.2023;NO1;99,3;Forbruk;Kapasitet i Kø;;;;
+23/00887;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2026;Aneo AS;Elvia As;12.01.2023;NO1;16,5;Forbruk;Kapasitet i Kø;;;;
+23/00920;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vardal;31.12.2025;Energeia AS;Elvia As;25.04.2023;NO1;30;Forbruk;Kapasitet i Kø;;;;
+23/00936;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;31.07.2024;Differ Energy AS;Elvia As;25.01.2023;NO1;5;Forbruk;Kapasitet i Kø;;;;
+23/00937;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2024;Innlandet Fornybar AS;Elvia As;04.01.2023;NO1;15;Forbruk;Kapasitet i Kø;;;;
+23/00945;Solkraft;;Geir Kåsa;Telemark og Vestfold;Rød;09.12.2024;Energeia AS;Lede AS;;NO2;20;Forbruk;Kapasitet i Kø;;;;
+23/00947;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.03.2024;Innlandet Fornybar AS;Elvia As;15.03.2023;NO1;10;Forbruk;Kapasitet i Kø;;;;
+23/00948;Vann;;Geir Kåsa;Telemark og Vestfold;Rjukan;30.12.2034;STATKRAFT ENERGI AS;Statkraft Energi As;10.03.2025;NO2;720;Forbruk;Kapasitet i Kø;;;;
+23/01128;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.03.2028;Landinfra Energy Norway AS;Elvia As;25.10.2023;NO1;184;Forbruk;Kapasitet i Kø;;;;
+23/01137;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;31.05.2025;Pyur Energy AS;Elvia As;31.03.2024;NO1;12,3;Forbruk;Kapasitet i Kø;;;;
+23/01160;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vardal;30.03.2031;Energeia Øystadmarka AS;Elvia As;29.04.2024;NO1;38;Forbruk;Kapasitet i Kø;;;;
+23/01194;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.04.2026;Energiea AS;Elvia As;21.06.2023;NO1;81;Forbruk;Kapasitet i Kø;;;;
+23/01206;Vind;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;30.08.2029;Zephyr;Linja AS;11.07.2024;NO3;200;Forbruk;Kapasitet i Kø;;;;
+23/01247;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;30.09.2025;Aneo Renewables Norway;Lede AS;;NO2;4;Forbruk;Kapasitet i Kø;;;;
+23/01306;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vardal;30.12.2026;HAFSLUND MAGNORA SOL AS;Elvia As;31.03.2024;NO1;26,5;Forbruk;Kapasitet i Kø;;;;
+23/01308;Vann;;Magnus Tennøe;Bergen og Haugalandet;Røldal;30.03.2032;LYSE KRAFT DA;Lyse Kraft DA;06.11.2023;NO2;292;Forbruk;Kapasitet i Kø;;;;
+23/01309;Vann;;Magnus Tennøe;Bergen og Haugalandet;Novle;;LYSE KRAFT DA;Lyse Kraft DA;06.11.2023;NO2;91;Forbruk;Kapasitet i Kø;;;;
+23/01337;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2026;Differ Energy AS;Elvia As;20.02.2024;NO1;5;Forbruk;Kapasitet i Kø;;;;
+23/01339;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2025;Solgrid AS;Elvia As;05.06.2023;NO1;7;Forbruk;Kapasitet i Kø;;;;
+23/01377;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;30.12.2028;Aneo AS;Elvia As;12.06.2024;NO1;40;Forbruk;Kapasitet i Kø;;;;
+23/01385;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.12.2026;Endra AS;Elvia As;08.11.2023;NO1;3;Forbruk;Kapasitet i Kø;;;;
+23/01386;Vann;;Heidi Hellesvik Ringstad;Innlandet;Vang;01.04.2028;Hafslund Kraft AS;Elvia As;26.03.2025;NO1;5,1;Forbruk;Kapasitet i Kø;;;;
+23/01389;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Fåberg;30.07.2025;Pyur Energy AS;Elvia As;31.03.2024;NO1;11,1;Forbruk;Kapasitet i Kø;;;;
+23/01420;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.06.2028;Pyur Energy AS;Elvia As;20.06.2023;NO1;8;Forbruk;Kapasitet i Kø;;;;
+23/01436;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.09.2029;HAFSLUND MAGNORA SOL AS;Elvia As;13.03.2025;NO1;29;Forbruk;Kapasitet i Kø;;;;
+23/01437;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.06.2027;Solgrid AS;Elvia As;13.12.2023;NO1;34;Forbruk;Kapasitet i Kø;;;;
+24/01449;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.12.2026;Hydro Rein AS;Elvia As;19.12.2023;NO1;32;Forbruk;Kapasitet i Kø;;;;
+24/01450;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;31.03.2026;Differ Energy AS;Elvia As;17.03.2024;NO1;6;Forbruk;Kapasitet i Kø;;;;
+24/01452;Solkraft;;Heidi Hellesvik Ringstad;Telemark og Vestfold;Flesaker;30.12.2026;Energeia Gunnhus AS;Glitre Nett AS;29.09.2024;NO1;5;Forbruk;Kapasitet i Kø;;;;
+24/01454;Solkraft;;Heidi Hellesvik Ringstad;Telemark og Vestfold;Flesaker;;Hydropower AS;Glitre Nett AS;30.12.2024;NO1;8;Forbruk;Kapasitet i Kø;;;;
+24/01459;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.06.2028;HAFSLUND MAGNORA SOL AS;Elvia As;17.02.2025;NO1;83;Forbruk;Kapasitet i Kø;;;;
+24/01467;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2028;Differ Energy AS;Elvia As;06.10.2024;NO1;15;Forbruk;Kapasitet i Kø;;;;
+24/01495;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.09.2027;Endra AS;Elvia As;21.04.2024;NO1;60;Forbruk;Kapasitet i Kø;;;;
+24/01527;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2026;SOLUTVIKLING AS;Elvia As;08.02.2024;NO1;5;Forbruk;Kapasitet i Kø;;;;
+24/01535;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;30.12.2029;Aneo AS;Elvia As;31.03.2024;NO1;70,5;Forbruk;Kapasitet i Kø;;;;
+24/01557;Vann;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;30.12.2027;SMÅKRAFT AS;Elvia As;17.06.2024;NO1;5,6;Forbruk;Kapasitet i Kø;;;;
+24/01562;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2026;SOLUTVIKLING AS;Elvia As;11.03.2024;NO1;16,8;Forbruk;Kapasitet i Kø;;;;
+24/01572;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vardal;30.12.2032;Zephyr AS;Elvia As;13.11.2024;NO1;295,2;Forbruk;Kapasitet i Kø;;;;
+24/01580;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.06.2026;HAFSLUND MAGNORA SOL AS;Elvia As;13.08.2024;NO1;30;Forbruk;Kapasitet i Kø;;;;
+24/01599;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2029;Innlandet Fornybar AS;Elvia As;02.11.2023;NO1;40;Forbruk;Kapasitet i Kø;;;;
+24/01609;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.09.2026;Pyur Energy AS;Elvia As;02.03.2025;NO1;7,2;Forbruk;Kapasitet i Kø;;;;
+24/01629;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.03.2028;Landinfra Energy Norway AS;Elvia As;30.03.2024;NO1;43;Forbruk;Kapasitet i Kø;;;;
+24/01645;Vind;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Halden;30.12.2030;Aremark sør DA;Elvia As;24.02.2025;NO1;210;Forbruk;Kapasitet i Kø;;;;
+24/01673;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;30.09.2026;NØK Forbybar AS;Elvia As;02.06.2024;NO1;4;Forbruk;Kapasitet i Kø;;;;
+24/01677;Vann;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.12.2028;Løvhaugsåa Kraftverk AS;Elvia As;24.10.2024;NO1;1,5;Forbruk;Kapasitet i Kø;;;;
+24/01686;Vann;;Geir Kåsa;Sør Rogaland og Agder;Kristiansand;29.06.2030;Å ENERGI VANNKRAFT AS;Glitre Nett AS;23.06.2024;NO2;25,5;Forbruk;Kapasitet i Kø;;;;
+24/01687;Vann;;Geir Kåsa;Sør Rogaland og Agder;Kristiansand;30.12.2030;Å ENERGI VANNKRAFT AS;Glitre Nett AS;23.06.2024;NO2;6;Forbruk;Kapasitet i Kø;;;;
+24/01694;Solkraft;;Geir Kåsa;Sør Rogaland og Agder;Kristiansand;29.09.2025;SOLKRAFT SØR AS;Glitre Nett AS;29.01.2025;NO2;0,01;Forbruk;Kapasitet i Kø;;;;
+24/01702;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.03.2030;Graupel Vind DA;Elvia As;04.07.2024;NO1;65;Forbruk;Kapasitet i Kø;;;;
+24/01705;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;28.06.2029;Hydro Energi;Linja AS;29.02.2024;NO5;8,7;Forbruk;Kapasitet i Kø;;;;
+24/01710;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.12.2027;Otto Langmoen;Elvia As;17.06.2024;NO1;4,96;Forbruk;Kapasitet i Kø;;;;
+24/01715;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;30.12.2030;HAFSLUND MAGNORA SOL AS;Elvia As;26.07.2023;NO1;163,5;Forbruk;Kapasitet i Kø;;;;
+24/01727;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;30.09.2027;Skagerak Kraft AS;Lede AS;03.07.2024;NO2;10;Forbruk;Kapasitet i Kø;;;;
+24/01734;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.09.2028;Pyur Energy AS;Elvia As;04.12.2024;NO1;51;Forbruk;Kapasitet i Kø;;;;
+24/01736;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2030;Haze Vind DA;Elvia As;04.07.2024;NO1;65;Forbruk;Kapasitet i Kø;;;;
+24/01745;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;30.01.2030;SFE Produksjon AS;Linja AS;18.08.2024;NO3;118;Forbruk;Kapasitet i Kø;;;;
+24/01746;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;30.01.2030;Årdal Energi Produksjon AS;Linja AS;09.07.2024;NO5;10;Forbruk;Kapasitet i Kø;;;;
+24/01750;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.12.2026;Endra AS;Elvia As;01.07.2024;NO1;10;Forbruk;Kapasitet i Kø;;;;
+24/01751;Vann;;Geir Kåsa;Telemark og Vestfold;Rjukan;29.09.2034;Hydro Energi As;Hydro Energi As;27.03.2025;NO2;750;Forbruk;Kapasitet i Kø;;;;
+24/01752;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Moskog;28.06.2029;SFE Produksjon AS;Linja AS;26.08.2024;NO3;16,5;Forbruk;Kapasitet i Kø;;;;
+24/01764;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vardal;30.03.2027;STORMVIND AS;Elvia As;19.08.2024;NO1;12;Forbruk;Kapasitet i Kø;;;;
+24/01765;Vann;;Heidi Hellesvik Ringstad;Innlandet;Vang;01.01.2028;Hafslund Kraft AS;Elvia As;13.09.2024;NO1;10;Forbruk;Kapasitet i Kø;;;;
+24/01773;Vann;;Geir Kåsa;Sør Rogaland og Agder;Honna;30.12.2030;Å ENERGI VANNKRAFT AS;Glitre Nett AS;23.06.2024;NO2;5;Forbruk;Kapasitet i Kø;;;;
+24/01787;Vann;;Lars Erik Johansen;Nord;Hergot;02.06.2030;Nygård kraftverk;Nordkraft Magasin As;07.10.2024;NO4;25;Forbruk;Kapasitet i Kø;;;;
+24/01812;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2031;Eidsiva Hafslund Vind DA;Elvia As;24.10.2024;NO1;43,2;Forbruk;Kapasitet i Kø;;;;
+24/01844;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Moskog;18.11.2028;Re Energi AS;Linja AS;18.11.2024;NO3;29;Forbruk;Kapasitet i Kø;;;;
+24/01910;Vann;;Geir Kåsa;Telemark og Vestfold;Holen;30.12.2035;Otra Kraft DA;Otra Kraft DA;12.12.2024;NO2;1500;Forbruk;Kapasitet i Kø;;;;
+25/01984;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;01.07.2027;SFE Produksjon;Linja AS;31.01.2025;NO3;8,7;Forbruk;Kapasitet i Kø;;;;
+25/01997;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;29.06.2028;HAFSLUND MAGNORA SOL AS;Elvia As;05.02.2025;NO1;86;Forbruk;Kapasitet i Kø;;;;
+25/02025;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;31.12.2028;HAFSLUND MAGNORA SOL AS;Lede AS;11.03.2025;NO2;15;Forbruk;Kapasitet i Kø;;;;
+25/02029;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2027;Aneo AS;Elvia As;18.12.2024;NO1;10;Forbruk;Kapasitet i Kø;;;;
+25/02043;Vann;;Hans Olav Ween;Hallingdal og Ringerike;Aurland3;31.12.2032;Hafslund Kraft AS;Hafslund Kraft As;23.04.2025;NO5;140;Forbruk;Kapasitet i Kø;;;;
+25/02044;Vann;;Hans Olav Ween;Hallingdal og Ringerike;Aurland2;31.12.2032;Hafslund Kraft AS;Hafslund Kraft As;01.05.2025;NO5;105;Forbruk;Kapasitet i Kø;;;;
+25/02051;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.06.2028;Energeia AS;Elvia As;25.04.2024;NO1;14;Forbruk;Kapasitet i Kø;;;;
+25/02052;Vann;;Geir Kåsa;Telemark og Vestfold;Hof;01.05.2028;GÅRDSKRAFT AS;Lede AS;10.02.2025;NO2;6;Forbruk;Kapasitet i Kø;;;;
+25/02061;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Nedre Røssåga;01.01.2028;Cadre;Linea AS;15.10.2025;NO4;8;Forbruk;Kapasitet i Kø;;;;
+25/02069;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;01.04.2028;SMÅKRAFT AS;Linja AS;06.01.2025;NO3;5,47;Forbruk;Kapasitet i Kø;;;;
+25/02072;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;31.12.2028;HAFSLUND MAGNORA SOL AS;Elvia As;17.02.2025;NO1;97;Forbruk;Kapasitet i Kø;;;;
+25/02074;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;31.12.2028;HAFSLUND MAGNORA SOL AS;Elvia As;07.04.2025;NO1;55;Forbruk;Kapasitet i Kø;;;;
+25/02076;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.06.2028;VINDR AS;Elvia As;17.12.2024;NO1;44;Forbruk;Kapasitet i Kø;;;;
+25/02094;Solkraft;;Geir Kåsa;Telemark og Vestfold;Hof;30.06.2027;Pyur Energy AS;Lede AS;28.04.2025;NO2;7,5;Forbruk;Kapasitet i Kø;;;;
+25/02115;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;30.12.2030;HAFSLUND MAGNORA SOL AS;Elvia As;31.03.2024;NO1;173,2;Forbruk;Kapasitet i Kø;;;;
+25/02116;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2029;Innlandet Fornybar AS;Elvia As;24.06.2024;NO1;80;Forbruk;Kapasitet i Kø;;;;
+25/02118;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.03.2028;Landinfra Energy Norway AS;Elvia As;05.11.2023;NO1;23;Forbruk;Kapasitet i Kø;;;;
+25/02119;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.03.2028;Landinfra Energy Norway AS;Elvia As;18.12.2023;NO1;13;Forbruk;Kapasitet i Kø;;;;
+25/02122;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;01.07.2027;SKS PRODUKSJON AS;Arva AS;03.09.2025;NO4;22;Forbruk;Kapasitet i Kø;;;;
+25/02155;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;30.12.2028;HAFSLUND MAGNORA SOL AS;Elvia As;24.04.2025;NO1;38;Forbruk;Kapasitet i Kø;;;;
+25/02156;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.06.2029;VINDR AS;Elvia As;05.05.2025;NO1;30,8;Forbruk;Kapasitet i Kø;;;;
+25/02158;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2029;HAFSLUND MAGNORA SOL AS;Elvia As;10.04.2025;NO1;47;Forbruk;Kapasitet i Kø;;;;
+25/02159;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.03.2029;VINDR AS;Elvia As;05.05.2025;NO1;70,4;Forbruk;Kapasitet i Kø;;;;
+25/02162;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;01.04.2027;Energeia AS;Elvia As;26.09.2025;NO1;10;Forbruk;Kapasitet i Kø;;;;
+25/02163;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;01.07.2029;CADRE AS;Arva AS;15.10.2025;NO4;7,6;Forbruk;Kapasitet i Kø;;;;
+25/02171;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;01.10.2027;SMÅKRAFT AS;Arva AS;22.08.2025;NO4;6,6;Forbruk;Kapasitet i Kø;;;;
+25/02179;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;01.07.2029;CADRE AS;Arva AS;09.10.2025;NO4;7,2;Forbruk;Kapasitet i Kø;;;;
+25/02190;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;31.10.2028;Årdal Energi Produksjon AS;Linja AS;28.02.2025;NO5;8,6;Forbruk;Kapasitet i Kø;;;;
+25/02192;Vind;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Halden;01.04.2030;Zephyr AS;Elvia As;08.10.2025;NO1;50;Forbruk;Kapasitet i Kø;;;;
+25/02196;Vind;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;01.01.2031;VINDR AS;Elvia As;15.08.2025;NO1;57,6;Forbruk;Kapasitet i Kø;;;;
+25/02197;Vind;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;01.01.2031;VINDR AS;Elvia As;26.08.2025;NO1;43,2;Forbruk;Kapasitet i Kø;;;;
+25/02200;Vann;;Heidi Hellesvik Ringstad;Innlandet;Vågåmo;01.04.2027;Hafslund Kraft AS;Fjellnett As;10.07.2025;NO3;7,2;Forbruk;Kapasitet i Kø;;;;
+25/02217;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;01.07.2028;VINDR AS;Elvia As;26.08.2025;NO1;35;Forbruk;Kapasitet i Kø;;;;
+25/02233;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vang;01.01.2031;VINDR AS;Elvia As;20.08.2025;NO1;50,4;Forbruk;Kapasitet i Kø;;;;
+25/02237;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;31.03.2028;HAFSLUND MAGNORA SOL AS;Lede AS;20.11.2024;NO2;27,8;Forbruk;Kapasitet i Kø;;;;
+25/02248;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vang;01.10.2031;VINDR AS;Elvia As;01.09.2025;NO1;36;Forbruk;Kapasitet i Kø;;;;
+25/02250;Solkraft;;Geir Kåsa;Telemark og Vestfold;Hof;31.08.2029;GEISLI ENERGI AS;Lede AS;07.07.2025;NO2;18;Forbruk;Kapasitet i Kø;;;;
+25/02251;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;30.09.2029;GEISLI ENERGI AS;Lede AS;09.07.2025;NO2;10,4;Forbruk;Kapasitet i Kø;;;;
+25/02257;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;01.07.2029;CADRE AS;Arva AS;15.10.2025;NO4;5,8;Forbruk;Kapasitet i Kø;;;;
+25/02413;Solkraft;;Heidi Hellesvik Ringstad;Telemark og Vestfold;Flesaker;01.06.2029;HAFSLUND MAGNORA SOL AS;Glitre Nett AS;11.10.2024;NO1;30,6;Forbruk;Kapasitet i Kø;;;;
+25/02464;Vind;;Heidi Hellesvik Ringstad;Innlandet;Minne;01.10.2030;VINDR AS;Elvia As;05.11.2025;NO1;36;Forbruk;Kapasitet i Kø;;;;
+25/02549;Vann;;Magnus Tennøe;Bergen og Haugalandet;Mauranger;01.01.2029;SMÅKRAFT AS;Fagne AS;26.06.2025;NO5;9,8;Forbruk;Kapasitet i Kø;;;;
+25/02584;Annen produksjon;;Heidi Hellesvik Ringstad;Innlandet;Minne;01.04.2026;STORMVIND AS;Elvia As;06.12.2024;NO1;20;Forbruk;Kapasitet i Kø;;;;
+25/02616;Vann;;Geir Kåsa;Telemark og Vestfold;Rjukan;30.12.2034;STATKRAFT ENERGI AS;Statkraft Energi As;;NO2;140;Forbruk;Kapasitet i Kø;;;;
+25/02619;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;01.04.2028;Pyur Energy AS;Elvia As;24.11.2025;NO1;7,4;Forbruk;Kapasitet i Kø;;;;
+25/02678;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;31.12.2029;Differ Energy AS;Lede AS;08.10.2025;NO2;25;Forbruk;Kapasitet i Kø;;;;
+21/00445;Vann;;Magnus Tennøe;Bergen og Haugalandet;Nesflaten;30.03.2032;LYSE KRAFT DA;Lyse Kraft DA;06.11.2023;NO2;280,2;Produksjon;Kapasitet i Kø;;;;
+23/01308;Vann;;Magnus Tennøe;Bergen og Haugalandet;Røldal;30.03.2032;LYSE KRAFT DA;Lyse Kraft DA;06.11.2023;NO2;292;Produksjon;Kapasitet i Kø;;;;
+23/01309;Vann;;Magnus Tennøe;Bergen og Haugalandet;Novle;;LYSE KRAFT DA;Lyse Kraft DA;06.11.2023;NO2;91;Produksjon;Kapasitet i Kø;;;;
+25/02549;Vann;;Magnus Tennøe;Bergen og Haugalandet;Mauranger;01.01.2029;SMÅKRAFT AS;Fagne AS;26.06.2025;NO5;9,8;Produksjon;Kapasitet i Kø;;;;
+25/02043;Vann;;Hans Olav Ween;Hallingdal og Ringerike;Aurland3;31.12.2032;Hafslund Kraft AS;Hafslund Kraft As;23.04.2025;NO5;140;Produksjon;Kapasitet i Kø;;;;
+25/02044;Vann;;Hans Olav Ween;Hallingdal og Ringerike;Aurland2;31.12.2032;Hafslund Kraft AS;Hafslund Kraft As;01.05.2025;NO5;105;Produksjon;Kapasitet i Kø;;;;
+25/02061;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Nedre Røssåga;01.01.2028;Cadre;Linea AS;15.10.2025;NO4;8;Produksjon;Kapasitet i Kø;;;;
+25/02122;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;01.07.2027;SKS PRODUKSJON AS;Arva AS;03.09.2025;NO4;22;Produksjon;Kapasitet i Kø;;;;
+25/02163;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;01.07.2029;CADRE AS;Arva AS;15.10.2025;NO4;7,6;Produksjon;Kapasitet i Kø;;;;
+25/02171;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;01.10.2027;SMÅKRAFT AS;Arva AS;22.08.2025;NO4;6,6;Produksjon;Kapasitet i Kø;;;;
+25/02179;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;01.07.2029;CADRE AS;Arva AS;09.10.2025;NO4;7,2;Produksjon;Kapasitet i Kø;;;;
+25/02257;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;01.07.2029;CADRE AS;Arva AS;15.10.2025;NO4;5,8;Produksjon;Kapasitet i Kø;;;;
+23/00827;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Nedre Vinstra;29.09.2026;Gudbrandsdalen Energi Fornybar AS;Vevig As;17.05.2022;NO1;6,3;Produksjon;Kapasitet i Kø;;;;
+23/00849;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;31.07.2024;Differ Energy AS;Elvia As;05.12.2022;NO1;5;Produksjon;Kapasitet i Kø;;;;
+23/00852;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2026;Energeia AS;Elvia As;21.06.2023;NO1;99,3;Produksjon;Kapasitet i Kø;;;;
+23/00887;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2026;Aneo AS;Elvia As;12.01.2023;NO1;16,5;Produksjon;Kapasitet i Kø;;;;
+23/00920;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vardal;31.12.2025;Energeia AS;Elvia As;25.04.2023;NO1;30;Produksjon;Kapasitet i Kø;;;;
+23/00936;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;31.07.2024;Differ Energy AS;Elvia As;25.01.2023;NO1;5;Produksjon;Kapasitet i Kø;;;;
+23/00937;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2024;Innlandet Fornybar AS;Elvia As;04.01.2023;NO1;15;Produksjon;Kapasitet i Kø;;;;
+23/00947;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.03.2024;Innlandet Fornybar AS;Elvia As;15.03.2023;NO1;10;Produksjon;Kapasitet i Kø;;;;
+23/01128;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.03.2028;Landinfra Energy Norway AS;Elvia As;25.10.2023;NO1;184;Produksjon;Kapasitet i Kø;;;;
+23/01137;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;31.05.2025;Pyur Energy AS;Elvia As;31.03.2024;NO1;12,3;Produksjon;Kapasitet i Kø;;;;
+23/01160;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vardal;30.03.2031;Energeia Øystadmarka AS;Elvia As;29.04.2024;NO1;38;Produksjon;Kapasitet i Kø;;;;
+23/01194;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.04.2026;Energiea AS;Elvia As;21.06.2023;NO1;81;Produksjon;Kapasitet i Kø;;;;
+23/01306;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vardal;30.12.2026;HAFSLUND MAGNORA SOL AS;Elvia As;31.03.2024;NO1;26,5;Produksjon;Kapasitet i Kø;;;;
+23/01337;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2026;Differ Energy AS;Elvia As;20.02.2024;NO1;5;Produksjon;Kapasitet i Kø;;;;
+23/01339;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2025;Solgrid AS;Elvia As;05.06.2023;NO1;7;Produksjon;Kapasitet i Kø;;;;
+23/01377;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;30.12.2028;Aneo AS;Elvia As;12.06.2024;NO1;40;Produksjon;Kapasitet i Kø;;;;
+23/01385;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.12.2026;Endra AS;Elvia As;08.11.2023;NO1;3;Produksjon;Kapasitet i Kø;;;;
+23/01386;Vann;;Heidi Hellesvik Ringstad;Innlandet;Vang;01.04.2028;Hafslund Kraft AS;Elvia As;26.03.2025;NO1;5,1;Produksjon;Kapasitet i Kø;;;;
+23/01389;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Fåberg;30.07.2025;Pyur Energy AS;Elvia As;31.03.2024;NO1;11,1;Produksjon;Kapasitet i Kø;;;;
+23/01420;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.06.2028;Pyur Energy AS;Elvia As;20.06.2023;NO1;8;Produksjon;Kapasitet i Kø;;;;
+23/01436;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.09.2029;HAFSLUND MAGNORA SOL AS;Elvia As;13.03.2025;NO1;29;Produksjon;Kapasitet i Kø;;;;
+23/01437;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.06.2027;Solgrid AS;Elvia As;13.12.2023;NO1;34;Produksjon;Kapasitet i Kø;;;;
+24/01449;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.12.2026;Hydro Rein AS;Elvia As;19.12.2023;NO1;32;Produksjon;Kapasitet i Kø;;;;
+24/01450;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;31.03.2026;Differ Energy AS;Elvia As;17.03.2024;NO1;6;Produksjon;Kapasitet i Kø;;;;
+24/01459;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.06.2028;HAFSLUND MAGNORA SOL AS;Elvia As;17.02.2025;NO1;83;Produksjon;Kapasitet i Kø;;;;
+24/01467;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2028;Differ Energy AS;Elvia As;06.10.2024;NO1;15;Produksjon;Kapasitet i Kø;;;;
+24/01495;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.09.2027;Endra AS;Elvia As;21.04.2024;NO1;60;Produksjon;Kapasitet i Kø;;;;
+24/01527;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2026;SOLUTVIKLING AS;Elvia As;08.02.2024;NO1;5;Produksjon;Kapasitet i Kø;;;;
+24/01535;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;30.12.2029;Aneo AS;Elvia As;31.03.2024;NO1;70,5;Produksjon;Kapasitet i Kø;;;;
+24/01557;Vann;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;30.12.2027;SMÅKRAFT AS;Elvia As;17.06.2024;NO1;5,6;Produksjon;Kapasitet i Kø;;;;
+24/01562;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2026;SOLUTVIKLING AS;Elvia As;11.03.2024;NO1;16,8;Produksjon;Kapasitet i Kø;;;;
+24/01572;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vardal;30.12.2032;Zephyr AS;Elvia As;13.11.2024;NO1;295,2;Produksjon;Kapasitet i Kø;;;;
+24/01580;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.06.2026;HAFSLUND MAGNORA SOL AS;Elvia As;13.08.2024;NO1;30;Produksjon;Kapasitet i Kø;;;;
+24/01599;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2029;Innlandet Fornybar AS;Elvia As;02.11.2023;NO1;40;Produksjon;Kapasitet i Kø;;;;
+24/01609;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.09.2026;Pyur Energy AS;Elvia As;02.03.2025;NO1;7,2;Produksjon;Kapasitet i Kø;;;;
+24/01629;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.03.2028;Landinfra Energy Norway AS;Elvia As;30.03.2024;NO1;43;Produksjon;Kapasitet i Kø;;;;
+24/01673;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;30.09.2026;NØK Forbybar AS;Elvia As;02.06.2024;NO1;4;Produksjon;Kapasitet i Kø;;;;
+24/01677;Vann;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.12.2028;Løvhaugsåa Kraftverk AS;Elvia As;24.10.2024;NO1;1,5;Produksjon;Kapasitet i Kø;;;;
+24/01702;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.03.2030;Graupel Vind DA;Elvia As;04.07.2024;NO1;65;Produksjon;Kapasitet i Kø;;;;
+24/01710;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.12.2027;Otto Langmoen;Elvia As;17.06.2024;NO1;4,96;Produksjon;Kapasitet i Kø;;;;
+24/01734;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;29.09.2028;Pyur Energy AS;Elvia As;04.12.2024;NO1;51;Produksjon;Kapasitet i Kø;;;;
+24/01736;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2030;Haze Vind DA;Elvia As;04.07.2024;NO1;65;Produksjon;Kapasitet i Kø;;;;
+24/01750;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.12.2026;Endra AS;Elvia As;01.07.2024;NO1;10;Produksjon;Kapasitet i Kø;;;;
+24/01764;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vardal;30.03.2027;STORMVIND AS;Elvia As;19.08.2024;NO1;12;Produksjon;Kapasitet i Kø;;;;
+24/01765;Vann;;Heidi Hellesvik Ringstad;Innlandet;Vang;01.01.2028;Hafslund Kraft AS;Elvia As;13.09.2024;NO1;10;Produksjon;Kapasitet i Kø;;;;
+24/01812;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2031;Eidsiva Hafslund Vind DA;Elvia As;24.10.2024;NO1;43,2;Produksjon;Kapasitet i Kø;;;;
+25/01997;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;29.06.2028;HAFSLUND MAGNORA SOL AS;Elvia As;05.02.2025;NO1;86;Produksjon;Kapasitet i Kø;;;;
+25/02029;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2027;Aneo AS;Elvia As;18.12.2024;NO1;10;Produksjon;Kapasitet i Kø;;;;
+25/02051;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.06.2028;Energeia AS;Elvia As;25.04.2024;NO1;14;Produksjon;Kapasitet i Kø;;;;
+25/02072;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;31.12.2028;HAFSLUND MAGNORA SOL AS;Elvia As;17.02.2025;NO1;97;Produksjon;Kapasitet i Kø;;;;
+25/02074;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;31.12.2028;HAFSLUND MAGNORA SOL AS;Elvia As;07.04.2025;NO1;55;Produksjon;Kapasitet i Kø;;;;
+25/02076;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.06.2028;VINDR AS;Elvia As;17.12.2024;NO1;44;Produksjon;Kapasitet i Kø;;;;
+25/02116;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.09.2029;Innlandet Fornybar AS;Elvia As;24.06.2024;NO1;80;Produksjon;Kapasitet i Kø;;;;
+25/02118;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.03.2028;Landinfra Energy Norway AS;Elvia As;05.11.2023;NO1;23;Produksjon;Kapasitet i Kø;;;;
+25/02119;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;30.03.2028;Landinfra Energy Norway AS;Elvia As;18.12.2023;NO1;13;Produksjon;Kapasitet i Kø;;;;
+25/02155;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;30.12.2028;HAFSLUND MAGNORA SOL AS;Elvia As;24.04.2025;NO1;38;Produksjon;Kapasitet i Kø;;;;
+25/02156;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;29.06.2029;VINDR AS;Elvia As;05.05.2025;NO1;30,8;Produksjon;Kapasitet i Kø;;;;
+25/02158;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.12.2029;HAFSLUND MAGNORA SOL AS;Elvia As;10.04.2025;NO1;47;Produksjon;Kapasitet i Kø;;;;
+25/02159;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;30.03.2029;VINDR AS;Elvia As;05.05.2025;NO1;70,4;Produksjon;Kapasitet i Kø;;;;
+25/02162;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vang;01.04.2027;Energeia AS;Elvia As;26.09.2025;NO1;10;Produksjon;Kapasitet i Kø;;;;
+25/02200;Vann;;Heidi Hellesvik Ringstad;Innlandet;Vågåmo;01.04.2027;Hafslund Kraft AS;Fjellnett As;10.07.2025;NO3;7,2;Produksjon;Kapasitet i Kø;;;;
+25/02217;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;01.07.2028;VINDR AS;Elvia As;26.08.2025;NO1;35;Produksjon;Kapasitet i Kø;;;;
+25/02233;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vang;01.01.2031;VINDR AS;Elvia As;20.08.2025;NO1;50,4;Produksjon;Kapasitet i Kø;;;;
+25/02248;Vind;;Heidi Hellesvik Ringstad;Innlandet;Vang;01.10.2031;VINDR AS;Elvia As;01.09.2025;NO1;36;Produksjon;Kapasitet i Kø;;;;
+25/02464;Vind;;Heidi Hellesvik Ringstad;Innlandet;Minne;01.10.2030;VINDR AS;Elvia As;05.11.2025;NO1;36;Produksjon;Kapasitet i Kø;;;;
+25/02584;Annen produksjon;;Heidi Hellesvik Ringstad;Innlandet;Minne;01.04.2026;STORMVIND AS;Elvia As;06.12.2024;NO1;20;Produksjon;Kapasitet i Kø;;;;
+25/02619;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Minne;01.04.2028;Pyur Energy AS;Elvia As;24.11.2025;NO1;7,4;Produksjon;Kapasitet i Kø;;;;
+24/01787;Vann;;Lars Erik Johansen;Nord;Hergot;02.06.2030;Nygård kraftverk;Nordkraft Magasin As;07.10.2024;NO4;25;Produksjon;Kapasitet i Kø;;;;
+24/01645;Vind;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Halden;30.12.2030;Aremark sør DA;Elvia As;24.02.2025;NO1;210;Produksjon;Kapasitet i Kø;;;;
+24/01715;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;30.12.2030;HAFSLUND MAGNORA SOL AS;Elvia As;26.07.2023;NO1;163,5;Produksjon;Kapasitet i Kø;;;;
+25/02115;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;30.12.2030;HAFSLUND MAGNORA SOL AS;Elvia As;31.03.2024;NO1;173,2;Produksjon;Kapasitet i Kø;;;;
+25/02192;Vind;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Halden;01.04.2030;Zephyr AS;Elvia As;08.10.2025;NO1;50;Produksjon;Kapasitet i Kø;;;;
+25/02196;Vind;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;01.01.2031;VINDR AS;Elvia As;15.08.2025;NO1;57,6;Produksjon;Kapasitet i Kø;;;;
+25/02197;Vind;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;01.01.2031;VINDR AS;Elvia As;26.08.2025;NO1;43,2;Produksjon;Kapasitet i Kø;;;;
+22/00751;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;30.12.2025;Småkraft under Breheim Nett;Linja AS;;NO5;13,3;Produksjon;Kapasitet i Kø;;;;
+23/01206;Vind;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;30.08.2029;Zephyr;Linja AS;11.07.2024;NO3;200;Produksjon;Kapasitet i Kø;;;;
+24/01705;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;28.06.2029;Hydro Energi;Linja AS;29.02.2024;NO5;8,7;Produksjon;Kapasitet i Kø;;;;
+24/01745;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;30.01.2030;SFE Produksjon AS;Linja AS;18.08.2024;NO3;118;Produksjon;Kapasitet i Kø;;;;
+24/01746;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;30.01.2030;Årdal Energi Produksjon AS;Linja AS;09.07.2024;NO5;10;Produksjon;Kapasitet i Kø;;;;
+24/01752;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Moskog;28.06.2029;SFE Produksjon AS;Linja AS;26.08.2024;NO3;16,5;Produksjon;Kapasitet i Kø;;;;
+24/01844;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Moskog;18.11.2028;Re Energi AS;Linja AS;18.11.2024;NO3;29;Produksjon;Kapasitet i Kø;;;;
+25/01984;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;01.07.2027;SFE Produksjon;Linja AS;31.01.2025;NO3;8,7;Produksjon;Kapasitet i Kø;;;;
+25/02069;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;01.04.2028;SMÅKRAFT AS;Linja AS;06.01.2025;NO3;5,47;Produksjon;Kapasitet i Kø;;;;
+25/02190;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;31.10.2028;Årdal Energi Produksjon AS;Linja AS;28.02.2025;NO5;8,6;Produksjon;Kapasitet i Kø;;;;
+24/01686;Vann;;Geir Kåsa;Sør Rogaland og Agder;Kristiansand;29.06.2030;Å ENERGI VANNKRAFT AS;Glitre Nett AS;23.06.2024;NO2;25,5;Produksjon;Kapasitet i Kø;;;;
+24/01687;Vann;;Geir Kåsa;Sør Rogaland og Agder;Kristiansand;30.12.2030;Å ENERGI VANNKRAFT AS;Glitre Nett AS;23.06.2024;NO2;6;Produksjon;Kapasitet i Kø;;;;
+24/01694;Solkraft;;Geir Kåsa;Sør Rogaland og Agder;Kristiansand;29.09.2025;SOLKRAFT SØR AS;Glitre Nett AS;29.01.2025;NO2;0,01;Produksjon;Kapasitet i Kø;;;;
+24/01773;Vann;;Geir Kåsa;Sør Rogaland og Agder;Honna;30.12.2030;Å ENERGI VANNKRAFT AS;Glitre Nett AS;23.06.2024;NO2;5;Produksjon;Kapasitet i Kø;;;;
+23/00816;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;31.12.2027;Fred. Olsen Renewables AS;Lede AS;18.11.2024;NO2;44;Produksjon;Kapasitet i Kø;;;;
+23/00945;Solkraft;;Geir Kåsa;Telemark og Vestfold;Rød;09.12.2024;Energeia AS;Lede AS;;NO2;20;Produksjon;Kapasitet i Kø;;;;
+23/00948;Vann;;Geir Kåsa;Telemark og Vestfold;Rjukan;30.12.2034;STATKRAFT ENERGI AS;Statkraft Energi As;10.03.2025;NO2;720;Produksjon;Kapasitet i Kø;;;;
+23/01247;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;30.09.2025;Aneo Renewables Norway;Lede AS;;NO2;4;Produksjon;Kapasitet i Kø;;;;
+24/01452;Solkraft;;Heidi Hellesvik Ringstad;Telemark og Vestfold;Flesaker;30.12.2026;Energeia Gunnhus AS;Glitre Nett AS;29.09.2024;NO1;5;Produksjon;Kapasitet i Kø;;;;
+24/01454;Solkraft;;Heidi Hellesvik Ringstad;Telemark og Vestfold;Flesaker;;Hydropower AS;Glitre Nett AS;30.12.2024;NO1;8;Produksjon;Kapasitet i Kø;;;;
+24/01727;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;30.09.2027;Skagerak Kraft AS;Lede AS;03.07.2024;NO2;10;Produksjon;Kapasitet i Kø;;;;
+24/01751;Vann;;Geir Kåsa;Telemark og Vestfold;Rjukan;29.09.2034;Hydro Energi As;Hydro Energi As;27.03.2025;NO2;750;Produksjon;Kapasitet i Kø;;;;
+24/01910;Vann;;Geir Kåsa;Telemark og Vestfold;Holen;30.12.2035;Otra Kraft DA;Otra Kraft DA;12.12.2024;NO2;1500;Produksjon;Kapasitet i Kø;;;;
+25/02025;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;31.12.2028;HAFSLUND MAGNORA SOL AS;Lede AS;11.03.2025;NO2;15;Produksjon;Kapasitet i Kø;;;;
+25/02052;Vann;;Geir Kåsa;Telemark og Vestfold;Hof;01.05.2028;GÅRDSKRAFT AS;Lede AS;10.02.2025;NO2;6;Produksjon;Kapasitet i Kø;;;;
+25/02094;Solkraft;;Geir Kåsa;Telemark og Vestfold;Hof;30.06.2027;Pyur Energy AS;Lede AS;28.04.2025;NO2;7,5;Produksjon;Kapasitet i Kø;;;;
+25/02237;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;31.03.2028;HAFSLUND MAGNORA SOL AS;Lede AS;20.11.2024;NO2;27,8;Produksjon;Kapasitet i Kø;;;;
+25/02250;Solkraft;;Geir Kåsa;Telemark og Vestfold;Hof;31.08.2029;GEISLI ENERGI AS;Lede AS;07.07.2025;NO2;18;Produksjon;Kapasitet i Kø;;;;
+25/02251;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;30.09.2029;GEISLI ENERGI AS;Lede AS;09.07.2025;NO2;10,4;Produksjon;Kapasitet i Kø;;;;
+25/02413;Solkraft;;Heidi Hellesvik Ringstad;Telemark og Vestfold;Flesaker;01.06.2029;HAFSLUND MAGNORA SOL AS;Glitre Nett AS;11.10.2024;NO1;30,6;Produksjon;Kapasitet i Kø;;;;
+25/02616;Vann;;Geir Kåsa;Telemark og Vestfold;Rjukan;30.12.2034;STATKRAFT ENERGI AS;Statkraft Energi As;;NO2;140;Produksjon;Kapasitet i Kø;;;;
+25/02678;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;31.12.2029;Differ Energy AS;Lede AS;08.10.2025;NO2;25;Produksjon;Kapasitet i Kø;;;;
+;Petroleum;;Lars Erik Johansen;Nord;Hyggevatn;;Equinor ASA;Equinor Asa;;NO4;;Forbruk;Reservert;03.04.2019;29.06.2029;21/00279;350
+;Datasenter;;Geir Kåsa;Sør Rogaland og Agder;Kristiansand;;Bulk;Bulk;;NO2;;Forbruk;Reservert;22.01.2023;30.12.2027;21/00289;300
+;Datasenter;;Geir Kåsa;Sør Rogaland og Agder;Kristiansand;;Bulk;Bulk;;NO2;;Forbruk;Reservert;22.05.2025;30.12.2029;24/01713;300
+;Datasenter;;Geir Kåsa;Sør Rogaland og Agder;Ertsmyra;;Tonstad Datapark AS;Glitre Nett AS;;NO2;;Forbruk;Reservert;29.09.2025;30.03.2028;24/01882;300
+;Hydrogen/ammoniakk;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;;Fortescue;Linja AS;;NO3;;Forbruk;Reservert;11.10.2023;28.06.2029;22/00667;300
+;Hydrogen/ammoniakk;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Nedre Røssåga;;Fuella AS;Fuella AS;;NO4;;Forbruk;Reservert;09.02.2024;31.12.2028;22/00524;300
+;Datasenter;;Magnus Tennøe;Sør Rogaland og Agder;Fagrafjell;;Green Mountain;Lnett AS;;NO2;;Forbruk;Reservert;12.09.2024;31.12.2031;23/01257;290
+;Hydrogen/ammoniakk;;Magnus Tennøe;Bergen og Haugalandet;Sauda;;Iverson e-Fuels AS;Iverson e-Fuels AS;;NO2;;Forbruk;Reservert;05.12.2022;30.12.2028;21/00111;270
+;Datasenter;;Lars Erik Johansen;Nord;Kvandal;;Aaktik Digital;Nordkraft Industrinett;;NO4;;Forbruk;Reservert;28.04.2021;30.11.2026;21/00233;230
+;Hydrogen/ammoniakk;;Geir Kåsa;Sør Rogaland og Agder;Arendal Industrinett;;North Ammonia;Glitre Nett AS;;NO2;;Forbruk;Reservert;28.04.2022;30.12.2029;21/00423;171
+;Datasenter;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Ringerike;;Odin Green DC AS;Glitre Nett AS;;NO1;;Forbruk;Reservert;09.10.2025;30.12.2032;24/01807;150
+;Datasenter;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Ringerike;;atNorth AS;Glitre Nett AS;;NO1;;Forbruk;Reservert;09.10.2025;30.12.2032;24/01805;146
+;Datasenter;;Geir Kåsa;Sør Rogaland og Agder;Brokke;;EdgeConneX MCN Norway AS;Lede AS;;NO2;;Forbruk;Reservert;29.10.2024;30.12.2027;23/01250;140
+;Petroleum;;Magnus Tennøe;Bergen og Haugalandet;Samnanger;;Aker BP;Aker BP ASA;;NO5;;Forbruk;Reservert;08.09.2022;31.12.2026;21/00100;140
+;Hydrogen/ammoniakk;;Magnus Tennøe;Bergen og Haugalandet;Lindås;;SkiGA AS Org. Nr. 929 597311;BKK AS;;NO5;;Forbruk;Reservert;19.03.2024;29.06.2026;23/01413;130
+;Datasenter;;Geir Kåsa;Telemark og Vestfold;Rød;;WSC;WS Computing AS;;NO2;;Forbruk;Reservert;05.11.2023;30.03.2027;22/00602;120
+;Hydrogen/ammoniakk;;Lars Erik Johansen;Nord;Varangerbotn;;Aker Clean Hydrogen og Varanger Kraft;Barents Nett As;;NO4;;Forbruk;Reservert;30.10.2023;30.01.2030;23/01093;120
+;Petroleum;;Magnus Tennøe;Bergen og Haugalandet;Spanne;;Equinor Energy AS;Equinor Asa;;NO2;;Forbruk;Reservert;27.05.2021;31.12.2032;21/00078;120
+;Petroleum;;Magnus Tennøe;Bergen og Haugalandet;Kollsnes;;Equinor ASA;Equinor Asa;;NO5;;Forbruk;Reservert;19.04.2019;30.06.2028;23/01056;105
+;Datasenter;;Geir Kåsa;Telemark og Vestfold;Rød;;WSC;Lede AS;;NO2;;Forbruk;Reservert;20.01.2021;30.09.2025;22/00632;100
+;Datasenter;;Magnus Tennøe;Sør Rogaland og Agder;Bjerkreim;;Green Mountain AS;Lnett AS;;NO2;;Forbruk;Reservert;16.06.2024;31.12.2026;23/01030;100
+;Datasenter;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Ringerike;;Stack AS;Glitre Nett AS;;NO1;;Forbruk;Reservert;20.03.2025;30.12.2027;24/01774;100
+;Industri;;Geir Kåsa;Telemark og Vestfold;T35;;Yara;Herøya Nett As;;;;Forbruk;Reservert;27.02.2023;29.09.2030;21/00196;100
+;Batteriproduksjon;;Geir Kåsa;Sør Rogaland og Agder;Arendal Industrinett;;Morrow Batteries;Glitre Nett AS;;NO2;;Forbruk;Reservert;22.08.2024;29.06.2028;21/00184;88,5
+;Datasenter;;Magnus Tennøe;Sør Rogaland og Agder;Fagrafjell;;Green Mountain;Lnett AS;;NO2;;Forbruk;Reservert;27.06.2024;31.03.2027;23/00955;80
+;Petroleum;;Christopher Aarnseth Ruud;Midt;Hofstad;;OKEA;Tensio AS;;NO3;;Forbruk;Reservert;09.06.2020;30.07.2026;21/00019;80
+;Datasenter;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;Green Mountain Enebakk AS;Elvia As;;NO1;;Forbruk;Reservert;21.09.2020;30.12.2027;21/00212;75
+;Hydrogen/ammoniakk;;Magnus Tennøe;Bergen og Haugalandet;Lindås;;Equinor ASA;BKK AS;;NO5;;Forbruk;Reservert;06.05.2025;31.12.2030;24/01632;75
+;Industri;;Magnus Tennøe;Bergen og Haugalandet;Kollsnes;;Carbon Removal;BKK AS;;NO5;;Forbruk;Reservert;19.03.2024;30.03.2028;23/01415;74
+;Datasenter;;Christopher Aarnseth Ruud;Midt;Tunnsjødal;;Exanorth AS;Tensio AS;;NO4;;Forbruk;Reservert;06.01.2022;31.12.2026;21/00460;70
+;Datasenter;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;;Lefdal Mine datacenter;Linja AS;;NO3;;Forbruk;Reservert;30.10.2018;29.06.2028;21/00298;63,8
+;Oppdrettsnæring;;Hans Olav Ween;Sogn og Sunnmøre;Ørskog;;Hofseth Aqua;Linja AS;;NO3;;Forbruk;Reservert;05.12.2023;30.03.2027;21/00063;62
+;Industri;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Rana;;SMA Mineal;Linea AS;;NO4;;Forbruk;Reservert;10.08.2025;30.12.2026;23/01430;60
+;Industri;;Lars Erik Johansen;Nord;Bardufoss Transformatorstasjon;;Finnfjord AS;Arva AS;;NO4;;Forbruk;Reservert;08.10.2025;30.06.2031;22/00533;60
+;Transport;;Geir Kåsa;Telemark og Vestfold;Hof;;Bane Nor Sf - Omformerstasjon Sande;Lede AS;;NO2;;Forbruk;Reservert;24.09.2023;29.06.2025;22/00633;60
+;Datasenter;;Geir Kåsa;Telemark og Vestfold;Grenland;;Klingstone AS;Lede AS;;NO2;;Forbruk;Reservert;28.10.2024;29.06.2028;24/01660;55
+;Industri;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Ringerike;;Billerud Korsnäs;Glitre Nett AS;;NO1;;Forbruk;Reservert;15.03.2023;31.12.2026;21/00341;55
+;Industri;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Ringerike;;Biojet AS;Glitre Nett AS;;NO1;;Forbruk;Reservert;09.10.2025;30.12.2032;25/02065;55
+;Petroleum;;Magnus Tennøe;Bergen og Haugalandet;Kollsnes;;Equinor ASA;Equinor Asa;;NO5;;Forbruk;Reservert;19.04.2019;29.08.2024;21/00207;51
+;Datasenter;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Kobbvatnet;;Northern DC;Kystnett As;;NO4;;Forbruk;Reservert;27.09.2022;30.11.2028;22/00692;50
+;Datasenter;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;Larkollveien 4 AS;Elvia As;;NO1;;Forbruk;Reservert;28.08.2025;29.09.2027;24/01770;50
+;Datasenter;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;atNorth AS;Elvia As;;NO1;;Forbruk;Reservert;13.10.2025;30.03.2028;23/01400;50
+;Hydrogen/ammoniakk;;Magnus Tennøe;Bergen og Haugalandet;Sauda;;Iverson e-Fuel;Iverson e-Fuels AS;;NO2;;Forbruk;Reservert;02.04.2024;30.12.2032;23/00872;50
+;Transport;;Magnus Tennøe;Bergen og Haugalandet;Litle Sotra;;Tresmarka AS;BKK AS;;NO5;;Forbruk;Reservert;06.05.2025;01.12.2028;24/01748;50
+;Datasenter;;Magnus Tennøe;Sør Rogaland og Agder;Fagrafjell;;GreenBox™ Data Center Solutions by Green Horizon AS;Lnett AS;;NO2;;Forbruk;Reservert;27.06.2024;31.12.2026;24/01503;48
+;Industri;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Marka;;Alcoa Mosjøen;Linea AS;;NO4;;Forbruk;Reservert;09.02.2024;30.12.2027;21/00475;47
+;Oppdrettsnæring;;Christopher Aarnseth Ruud;Midt;Surna;;Salfjord AS;Mellom AS;;NO3;;Forbruk;Reservert;13.03.2025;01.01.2028;21/00068;45
+;Hydrogen/ammoniakk;;Lars Erik Johansen;Nord;Skaidi;;Horisont Energi;Lucerna AS;;NO4;;Forbruk;Reservert;28.06.2023;02.04.2028;21/00365;45
+;Petroleum;;Geir Kåsa;Sør Rogaland og Agder;Kvinesdal;;Aker BP ASA;Alcoa Norway AS;;NO2;;Forbruk;Reservert;02.12.2019;31.12.2025;21/00247;45
+;Industri;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;Hafslund Celsio AS;Elvia As;;NO1;;Forbruk;Reservert;19.11.2023;30.12.2027;22/00635;41
+;Oppdrettsnæring;;Magnus Tennøe;Bergen og Haugalandet;Lindås;;Mongstad Eiendomsselskap;BKK AS;;NO5;;Forbruk;Reservert;19.03.2024;29.06.2026;23/01414;40
+;Industri;;Geir Kåsa;Telemark og Vestfold;Grenland;;INEOS Bamble AS;Lede AS;;NO2;;Forbruk;Reservert;05.02.2024;30.03.2030;22/00493;37
+;Datasenter;;Magnus Tennøe;Sør Rogaland og Agder;Bjerkreim;;GreenBox™ Data Center Solutions by Green Horizon AS;Lnett AS;;NO2;;Forbruk;Reservert;27.06.2024;31.12.2027;24/01504;36
+;Hydrogen/ammoniakk;;Geir Kåsa;Telemark og Vestfold;Rjukan;;Norwegian Hydrogen AS;Lede AS;;NO2;;Forbruk;Reservert;28.09.2021;30.12.2027;21/00397;35
+;Industri;;Lars Erik Johansen;Nord;Skaidi;;Nussir AS;Lucerna AS;;NO4;;Forbruk;Reservert;27.02.2022;30.09.2026;21/00339;35
+;Industri;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;Borregaard AS;Elvia As;;NO1;;Forbruk;Reservert;07.12.2023;29.06.2027;21/00385;35
+;Datasenter;;Geir Kåsa;Telemark og Vestfold;Rjukan;;Green Mountain AS;Lede AS;;NO2;;Forbruk;Reservert;07.09.2020;29.06.2025;24/01597;33
+;Datasenter;;Geir Kåsa;Telemark og Vestfold;Rjukan;;Green Mountain AS;Lede AS;;NO2;;Forbruk;Reservert;12.02.2025;31.08.2025;24/01869;33
+;Datasenter;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;SI OSL 03.2 AS;Elvia As;;NO1;;Forbruk;Reservert;13.10.2025;29.06.2033;23/01372;32
+;Datasenter;;Magnus Tennøe;Bergen og Haugalandet;Haugsvær;;Regn / Kitebrook;BKK AS;;NO5;;Forbruk;Reservert;27.10.2020;31.03.2027;21/00206;30
+;Datasenter;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;atNorth AS;Elvia As;;NO1;;Forbruk;Reservert;12.05.2025;30.03.2028;23/00956;30
+;Datasenter;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Svartisen;;Nscale;Arva AS;;NO4;;Forbruk;Reservert;02.10.2025;30.12.2027;22/00665;30
+;Datasenter;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Ringerike;;atNorth AS;Glitre Nett AS;;NO1;;Forbruk;Reservert;09.10.2025;30.12.2032;24/01894;30
+;Hydrogen/ammoniakk;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;;GreenH;Arva AS;;NO4;;Forbruk;Reservert;30.06.2023;29.06.2027;21/00191;30
+;Hydrogen/ammoniakk;;Lars Erik Johansen;Nord;Mestervik;;Neptun Tromsø AS;Arva AS;;NO4;;Forbruk;Reservert;08.10.2025;31.03.2028;22/00754;30
+;Industri;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;Kronos Titan AS;Elvia As;;NO1;;Forbruk;Reservert;12.05.2025;30.12.2030;23/00999;30
+;Petroleum;;Magnus Tennøe;Bergen og Haugalandet;Kårstø;;Gassco AS;Gassco AS;;NO2;;Forbruk;Reservert;15.05.2019;30.12.2029;21/00283;30
+;Industri;;Geir Kåsa;Telemark og Vestfold;Porsgrunn;;Heidelberg Materials Sement;Lede AS;;NO2;;Forbruk;Reservert;18.01.2023;31.12.2022;22/00505;29
+;Hydrogen/ammoniakk;;Geir Kåsa;Telemark og Vestfold;T35;;Nordic Electrofuel AS;Herøya Nett As;;;;Forbruk;Reservert;18.01.2023;30.06.2028;21/00112;26
+;Industri;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;;Hydro Aluminium AS;Linja AS;;NO5;;Forbruk;Reservert;17.02.2019;29.06.2026;21/00222;26
+;Industri;;Geir Kåsa;Telemark og Vestfold;Grenland;;INEOS Rafnes AS;Lede AS;;NO2;;Forbruk;Reservert;05.02.2024;30.12.2027;21/00458;26
+;Datasenter;;Magnus Tennøe;Sør Rogaland og Agder;Fagrafjell;;MS Kvål;Lnett AS;;NO2;;Forbruk;Reservert;27.05.2024;31.12.2027;25/02311;25
+;Datasenter;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;SI OSL 03.2 AS;Elvia As;;NO1;;Forbruk;Reservert;28.04.2025;29.06.2033;23/01062;25
+;Industri;;Magnus Tennøe;Bergen og Haugalandet;Kollsnes;;FlexFuels AS;BKK AS;;NO5;;Forbruk;Reservert;06.05.2025;01.01.2028;25/02009;25
+;Annet forbruk;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;Viken Energy AS;Elvia As;;NO1;;Forbruk;Reservert;08.11.2020;30.12.2028;25/02117;25
+;Datasenter;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Ulven;;Skygard 1 AS;Elvia As;;NO1;;Forbruk;Reservert;18.11.2024;30.12.2029;23/01042;24,2
+;Transport;;Heidi Hellesvik Ringstad;Innlandet;Vang;;BaneNor SF;Elvia As;;NO1;;Forbruk;Reservert;06.12.2020;30.05.2026;21/00173;24
+;Transport;;Magnus Tennøe;Sør Rogaland og Agder;Stølaheia;;Stavanger Havn;Lnett AS;;NO2;;Forbruk;Reservert;22.05.2024;31.12.2025;25/02320;24
+;Datasenter;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;SI OSL 03.2 AS;Elvia As;;NO1;;Forbruk;Reservert;19.11.2023;29.06.2033;21/00169;22
+;Industri;;Lars Erik Johansen;Nord;Sortland;;Elmea AS;Vestall AS;;NO4;;Forbruk;Reservert;26.02.2023;31.05.2027;23/00970;21,4
+;Datasenter;;Geir Kåsa;Telemark og Vestfold;Rød;;WSC;Lede AS;;NO2;;Forbruk;Reservert;24.09.2023;30.09.2025;21/00335;20
+;Oppdrettsnæring;;Magnus Tennøe;Bergen og Haugalandet;Lindås;;Viking Aqua;BKK AS;;NO5;;Forbruk;Reservert;26.05.2025;01.12.2027;25/02045;20
+;Hydrogen/ammoniakk;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Svartisen;;Neptun GGA;Arva AS;;NO4;;Forbruk;Reservert;30.06.2023;29.06.2027;22/00695;20
+;Hydrogen/ammoniakk;;Hans Olav Ween;Sogn og Sunnmøre;Moskog;;HyFuel  AS;Linja AS;;NO3;;Forbruk;Reservert;21.09.2023;29.07.2027;23/00869;20
+;Hydrogen/ammoniakk;;Hans Olav Ween;Sogn og Sunnmøre;Ørskog;;Norwegian Hydrogen AS;Linja AS;;NO3;;Forbruk;Reservert;05.12.2023;29.04.2027;22/00600;20
+;Hydrogen/ammoniakk;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Nedre Røssåga;;GreenH;Linea AS;;NO4;;Forbruk;Reservert;09.02.2024;31.03.2027;22/00701;20
+;Hydrogen/ammoniakk;;Magnus Tennøe;Sør Rogaland og Agder;Fagrafjell;;Norwegian Hydrogen;Lnett AS;;NO2;;Forbruk;Reservert;27.06.2024;30.12.2027;23/01421;20
+;Industri;;Magnus Tennøe;Bergen og Haugalandet;Dale;;Dale Fabrikker;BKK AS;;NO5;;Forbruk;Reservert;11.12.2023;01.01.2027;23/01416;20
+;Industri;;Magnus Tennøe;Bergen og Haugalandet;Kollsnes;;Northern Lights trinn 2;BKK AS;;NO5;;Forbruk;Reservert;19.03.2024;30.12.2028;23/01418;20
+;Industri;;Magnus Tennøe;Bergen og Haugalandet;Litle Sotra;;Equinor ASA;BKK AS;;NO5;;Forbruk;Reservert;26.05.2025;01.01.2029;24/01633;20
+;Annet forbruk;;Geir Kåsa;Sør Rogaland og Agder;Kvinesdal;;Ventyr;VENTYR SNII AS;;NO2;;Forbruk;Reservert;07.10.2024;30.12.2030;25/02861;20
+;Datasenter;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Ringerike;;Green Mountain AS;Glitre Nett AS;;NO1;;Forbruk;Reservert;25.09.2024;29.09.2027;23/01370;18,5
+;Industri;;Geir Kåsa;Telemark og Vestfold;Grenland;;INEOS Rafnes AS;Lede AS;;NO2;;Forbruk;Reservert;05.02.2024;30.12.2030;22/00529;18
+;Transport;;Magnus Tennøe;Sør Rogaland og Agder;Bærheim;;Kolumbus AS;Lnett AS;;NO2;;Forbruk;Reservert;11.04.2025;29.06.2026;24/01720;18
+;Transport;;Lars Erik Johansen;Nord;Alta tra;;Alta Havn;Alut As;;NO4;;Forbruk;Reservert;20.11.2025;24.06.2027;23/01076;18
+;Oppdrettsnæring;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Nedre Røssåga;;Arctic Seafarm;Linea AS;;NO4;;Forbruk;Reservert;09.02.2024;30.06.2026;22/00643;17,6
+;Transport;;Magnus Tennøe;Bergen og Haugalandet;Arna;;STATENS VEGVESEN;BKK AS;;NO5;;Forbruk;Reservert;10.11.2022;01.07.2026;21/00200;17
+;Datasenter;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;SI OSL 04 AS;Elvia As;;NO1;;Forbruk;Reservert;25.01.2021;29.06.2033;21/00172;16
+;Transport;;Hans Olav Ween;Hallingdal og Ringerike;Aurland2;;Aurland Hamnevesen;Sygnir AS;;NO5;;Forbruk;Reservert;04.09.2025;30.04.2026;23/01145;16
+;Oppdrettsnæring;;Christopher Aarnseth Ruud;Midt;Åfjord;;Vikingbase;Tensio AS;;NO3;;Forbruk;Reservert;06.12.2023;31.12.2027;21/00371;15,7
+;Industri;;Christopher Aarnseth Ruud;Midt;Trollheim;;Wäcker Chemicals;Tensio AS;;NO3;;Forbruk;Reservert;09.06.2022;30.12.2031;21/00437;15,5
+;Datasenter;;Geir Kåsa;Telemark og Vestfold;Grenland;;Klingstone AS;Lede AS;;NO2;;Forbruk;Reservert;31.12.2020;30.12.2025;21/00165;15
+;Datasenter;;Christopher Aarnseth Ruud;Midt;Fræna;;Troll Housing AS;Elinett AS;;NO3;;Forbruk;Reservert;06.12.2023;01.07.2027;22/00550;15
+;Datasenter;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Ringerike;;Odin Green DC AS;Glitre Nett AS;;NO1;;Forbruk;Reservert;25.09.2024;29.09.2026;23/01304;15
+;Datasenter;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Ringerike;;Bulk AS;Glitre Nett AS;;NO1;;Forbruk;Reservert;09.10.2025;30.12.2032;25/02031;15
+;Oppdrettsnæring;;Hans Olav Ween;Sogn og Sunnmøre;Moskog;;Havlandet Matfisk AS;Linja AS;;NO3;;Forbruk;Reservert;21.09.2023;29.11.2027;23/01043;15
+;Industri;;Lars Erik Johansen;Nord;Boltås;;Rødskjær;Noranett AS;;NO4;;Forbruk;Reservert;02.01.2023;31.05.2027;22/00630;15
+;Industri;;Geir Kåsa;Telemark og Vestfold;Grenland;;INOVYN Norge As;Lede AS;;NO2;;Forbruk;Reservert;18.01.2023;30.12.2028;21/00103;14
+;Industri;;Geir Kåsa;Telemark og Vestfold;T35;;Yara;Herøya Nett As;;;;Forbruk;Reservert;18.01.2023;30.10.2024;21/00185;14
+;Transport;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Smestad;;OSLO HAVN KF;Elvia As;;NO1;;Forbruk;Reservert;23.10.2024;29.06.2026;23/01263;14
+;Transport;;Geir Kåsa;Sør Rogaland og Agder;Kristiansand;;AKT;Glitre Nett AS;;NO2;;Forbruk;Reservert;25.05.2025;30.12.2028;22/00614;14
+;Oppdrettsnæring;;Christopher Aarnseth Ruud;Midt;Fræna;;Salmon Evolution;Elinett AS;;NO3;;Forbruk;Reservert;06.12.2023;01.03.2027;22/00544;13,3
+;Datasenter;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;Microsoft Datacenter Norway AS;Elvia As;;NO1;;Forbruk;Reservert;07.05.2021;30.12.2028;21/00163;13
+;Oppdrettsnæring;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Svartisen;;Nova Sea;Arva AS;;NO4;;Forbruk;Reservert;30.06.2023;30.12.2026;21/00435;13
+;Industri;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;;Åsmyra Industripark;Arva AS;;NO4;;Forbruk;Reservert;30.06.2023;30.03.2026;22/00598;13
+;Industri;;Hans Olav Ween;Sogn og Sunnmøre;Høyanger;;Hydro Aluminium AS;Linja AS;;NO3;;Forbruk;Reservert;16.11.2025;30.12.2031;23/01196;13
+;Datasenter;;Magnus Tennøe;Sør Rogaland og Agder;Stølaheia;;Green Mountain AS;Lnett AS;;NO2;;Forbruk;Reservert;22.05.2024;31.03.2032;25/02325;12,5
+;Transport;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Sogn;;Oslo Kommune Fornebubanen;Elvia As;;NO1;;Forbruk;Reservert;23.10.2024;29.06.2028;25/02114;12,5
+;Oppdrettsnæring;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;;Sisomar Smolt;Arva AS;;NO4;;Forbruk;Reservert;30.06.2023;30.12.2031;21/00351;12,3
+;Datasenter;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;Bulk Infrastructure Group AS;Elvia As;;NO1;;Forbruk;Reservert;28.04.2025;29.06.2029;23/00821;12
+;Oppdrettsnæring;;Christopher Aarnseth Ruud;Midt;Fræna;;Salmon Evolution AS;Elinett AS;;NO3;;Forbruk;Reservert;11.03.2020;31.12.2027;23/01154;12
+;Industri;;Geir Kåsa;Telemark og Vestfold;Grenland;;INOVYN Norge As;Lede AS;;NO2;;Forbruk;Reservert;18.01.2023;30.03.2029;21/00097;12
+;Industri;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Sylling;;Chemring Nobel AS;Glitre Nett AS;;NO1;;Forbruk;Reservert;18.03.2025;30.12.2026;24/01545;12
+;Transport;;Christopher Aarnseth Ruud;Midt;Fræna;;Plug Romsdal AS;Elinett AS;;NO3;;Forbruk;Reservert;06.12.2023;30.11.2026;23/01109;12
+;Transport;;Lars Erik Johansen;Nord;Narvik;;Plug Nord AS;Noranett AS;;NO4;;Forbruk;Reservert;08.10.2025;02.09.2026;23/00866;12
+;Transport;;Hans Olav Ween;Sogn og Sunnmøre;Moskog;;Nordfjord Havn IKS;Linja AS;;NO3;;Forbruk;Reservert;12.11.2025;27.04.2028;24/01744;12
+;Industri;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Kobbvatnet;;TQC AS;Kystnett As;;NO4;;Forbruk;Reservert;27.09.2022;30.06.2028;25/02504;11
+;Industri;;Heidi Hellesvik Ringstad;Telemark og Vestfold;Flesaker;;Drammen fjernvarme;Glitre Nett AS;;NO1;;Forbruk;Reservert;15.03.2023;30.12.2025;21/00400;11
+;Industri;;Geir Kåsa;Telemark og Vestfold;Bamble;;Recuro AS;Lede AS;;NO2;;Forbruk;Reservert;10.04.2025;29.09.2029;24/01492;11
+;Datasenter;;Magnus Tennøe;Sør Rogaland og Agder;Fagrafjell;;Green Mountain;Lnett AS;;NO2;;Forbruk;Reservert;27.05.2024;31.12.2025;25/02314;10
+;Hydrogen/ammoniakk;;Lars Erik Johansen;Nord;Sildvik;;Norweigan Hydrogen AS;Norwegian Hydrogen AS;;NO4;;Forbruk;Reservert;30.10.2023;30.01.2027;22/00660;10
+;Hydrogen/ammoniakk;;Magnus Tennøe;Sør Rogaland og Agder;Fagrafjell;;Norwegian Hydrogen;Lnett AS;;NO2;;Forbruk;Reservert;27.05.2024;31.12.2025;25/02315;10
+;Annet forbruk;;Magnus Tennøe;Bergen og Haugalandet;Fana Transformatorstasjon;;Unntatt offentlighet;Unntatt offentlighet;;NO5;;Forbruk;Reservert;10.11.2022;31.03.2028;24/01794;10
+;Hydrogen/ammoniakk;;Christopher Aarnseth Ruud;Midt;Eidum;;Meråker Hydrogen AS;Tensio AS;;NO3;;Forbruk;Reservert;06.12.2023;01.10.2027;22/00516;9,2
+;Oppdrettsnæring;;Magnus Tennøe;Bergen og Haugalandet;Stord;;Lerøy;Fagne AS;;NO2;;Forbruk;Reservert;23.11.2023;30.09.2026;21/00127;9
+;Hydrogen/ammoniakk;;Magnus Tennøe;Bergen og Haugalandet;Kollsnes;;H2 Production AS;BKK AS;;NO5;;Forbruk;Reservert;19.03.2024;30.12.2029;23/01412;9
+;Industri;;Christopher Aarnseth Ruud;Midt;Fræna;;Omya Hustadmarmor AS;Elinett AS;;NO3;;Forbruk;Reservert;15.10.2018;31.12.2028;21/00036;9
+;Transport;;Magnus Tennøe;Bergen og Haugalandet;Dale;;STATENS VEGVESEN;BKK AS;;NO5;;Forbruk;Reservert;10.11.2022;01.04.2026;22/00730;9
+;Annet forbruk;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Sogn;;Nye Rikshopistalet sykehus;Elvia As;;NO1;;Forbruk;Reservert;12.02.2024;30.03.2030;24/01491;9
+;Transport;;Geir Kåsa;Telemark og Vestfold;Hof;;Kopstad Godsterminal - Full utbygging;Lede AS;;NO2;;Forbruk;Reservert;24.09.2023;29.06.2026;23/00896;8,8
+;Oppdrettsnæring;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Nedre Røssåga;;Fishbase Infrastructure;Linea AS;;NO4;;Forbruk;Reservert;09.02.2024;31.12.2024;23/00961;8,7
+;Industri;;Lars Erik Johansen;Nord;Narvik;;Narvikfjellet Allmen AS;Noranett AS;;NO4;;Forbruk;Reservert;20.08.2025;31.01.2028;25/01986;8,5
+;Datasenter;;Magnus Tennøe;Sør Rogaland og Agder;Fagrafjell;;GREEN HORIZON AS;Lnett AS;;NO2;;Forbruk;Reservert;27.06.2024;31.12.2028;24/01601;8
+;Datasenter;;Magnus Tennøe;Sør Rogaland og Agder;Bærheim;;Forus Industry Arena AS;Lnett AS;;NO2;;Forbruk;Reservert;16.10.2024;30.12.2031;24/01721;8
+;Oppdrettsnæring;;Geir Kåsa;Telemark og Vestfold;Rjukan;;Hima Seafood;Lede AS;;NO2;;Forbruk;Reservert;07.09.2020;31.12.2024;24/01598;8
+;Oppdrettsnæring;;Magnus Tennøe;Bergen og Haugalandet;Stord;;Alsaker Fjordbruk Øyerhamn Unitech og VGS Espevær;Fagne AS;;NO2;;Forbruk;Reservert;10.12.2020;29.12.2027;22/00709;8
+;Oppdrettsnæring;;Lars Erik Johansen;Nord;Adamselv;;Grieg Seafood;Area Nett AS;;NO4;;Forbruk;Reservert;23.03.2023;31.12.2025;22/00708;8
+;Industri;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;Frevar KF;Elvia As;;NO1;;Forbruk;Reservert;12.05.2025;30.12.2030;23/01210;8
+;Annet forbruk;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hamang;;Oslofjord Varme AS;Elvia As;;NO1;;Forbruk;Reservert;16.10.2024;30.12.2026;24/01509;8
+;Annet forbruk;;Geir Kåsa;Telemark og Vestfold;Rjukan;;Statkraft;Lede AS;;NO2;;Forbruk;Reservert;12.02.2025;31.12.2029;24/01886;8
+;Annet forbruk;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Furuset;;Nye Aker sykehus;Elvia As;;NO1;;Forbruk;Reservert;12.02.2024;30.03.2027;24/01490;7,8
+;Industri;;Lars Erik Johansen;Nord;Kvitfossen;;Oppdrett;Elmea AS;;NO4;;Forbruk;Reservert;19.01.2023;30.11.2026;22/00685;7,5
+;Industri;;Christopher Aarnseth Ruud;Midt;Aura;;Hydro Aluminium AS;Hydro Aluminium As;;NO3;;Forbruk;Reservert;14.03.2024;31.12.2028;23/01116;7,5
+;Industri;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;;Arctic Sapphire;Arva AS;;NO4;;Forbruk;Reservert;02.06.2019;29.06.2026;25/02107;7
+;Industri;;Heidi Hellesvik Ringstad;Innlandet;Vardal;;Nammo Raufoss AS;Elvia As;;NO1;;Forbruk;Reservert;04.06.2023;06.11.2025;23/00927;7
+;Industri;;Christopher Aarnseth Ruud;Midt;Ogndal;;MM Follacell;Tensio AS;;NO3;;Forbruk;Reservert;14.03.2025;01.10.2029;22/00700;7
+;Industri;;Hans Olav Ween;Sogn og Sunnmøre;Høyanger;;Hydro Aluminium AS;Linja AS;;NO3;;Forbruk;Reservert;16.11.2025;29.01.2026;23/01198;7
+;Annet forbruk;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Ulven;;Hafslund Celsio AS;Elvia As;;NO1;;Forbruk;Reservert;18.11.2024;29.06.2030;23/01232;7
+;Oppdrettsnæring;;Magnus Tennøe;Bergen og Haugalandet;Midtfjellet;;Bolaks AS;Fagne AS;;NO2;;Forbruk;Reservert;23.11.2023;30.12.2027;23/00924;6,9
+;Industri;;Christopher Aarnseth Ruud;Midt;Strinda;;NTNU Tyholt Marin center;Tensio AS;;NO3;;Forbruk;Reservert;21.05.2021;30.12.2027;21/00333;6,6
+;Hydrogen/ammoniakk;;Magnus Tennøe;Sør Rogaland og Agder;Fagrafjell;;GreenH Fiskå;Lnett AS;;NO2;;Forbruk;Reservert;27.05.2024;31.12.2025;25/02313;6,5
+;Industri;;Heidi Hellesvik Ringstad;Innlandet;Nedre Vinstra;;Driva Aquaculture AS;Vevig As;;NO1;;Forbruk;Reservert;27.06.2024;29.06.2027;23/01213;6,5
+;Transport;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;;AVINOR AS;Arva AS;;NO4;;Forbruk;Reservert;29.06.2023;29.09.2027;25/02038;6,5
+;Oppdrettsnæring;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Svartisen;;Helgeland Smolt AS;Arva AS;;NO4;;Forbruk;Reservert;30.06.2023;29.09.2028;21/00434;6,3
+;Transport;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Smestad;;Oslo Kommune Fornebubanen;Elvia As;;NO1;;Forbruk;Reservert;23.10.2024;29.06.2028;24/01620;6,2
+;Hydrogen/ammoniakk;;Magnus Tennøe;Sør Rogaland og Agder;Kjelland;;Kaupanes Hydrogen AS;Lnett AS;;NO2;;Forbruk;Reservert;27.06.2024;30.06.2027;24/01627;6
+;Industri;;Geir Kåsa;Telemark og Vestfold;Grenland;;LanzaTech;Herøya Nett As;;NO2;;Forbruk;Reservert;10.04.2025;29.06.2028;23/01246;6
+;Transport;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;RUTER AS;Elvia As;;NO1;;Forbruk;Reservert;25.04.2025;29.09.2028;23/01371;6
+;Hydrogen/ammoniakk;;Hans Olav Ween;Sogn og Sunnmøre;Høyanger;;Hydro Havrand;Linja AS;;NO3;;Forbruk;Reservert;24.09.2025;14.10.2025;23/01144;5,8
+;Oppdrettsnæring;;Lars Erik Johansen;Nord;Hinnøy;;Andfjord Salmon;Noranett Andøy AS;;NO4;;Forbruk;Reservert;20.02.2023;24.06.2027;22/00625;5,6
+;Oppdrettsnæring;;Lars Erik Johansen;Nord;Vinnelys;;Lerøy;Vissi AS;;NO4;;Forbruk;Reservert;30.10.2023;31.05.2026;22/00673;5,6
+;Datasenter;;Lars Erik Johansen;Nord;Sautso;;Artic Core AS;Vissi AS;;NO4;;Forbruk;Reservert;08.10.2025;31.05.2026;22/00696;5
+;Oppdrettsnæring;;Lars Erik Johansen;Nord;Skaidi;;Cermaq;Lucerna AS;;NO4;;Forbruk;Reservert;30.03.2023;31.12.2025;23/00893;5
+;Oppdrettsnæring;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Kolsvik;;AQUACULTURE INNOVATION AS;Linea AS;;NO4;;Forbruk;Reservert;08.02.2024;29.06.2025;25/02185;5
+;Industri;;Christopher Aarnseth Ruud;Midt;Fræna;;Omya Hustadmarmor AS;Elinett AS;;NO3;;Forbruk;Reservert;15.10.2018;31.12.2031;23/01153;5
+;Industri;;Christopher Aarnseth Ruud;Midt;Strinda;;Statkraft Varme;Tensio AS;;NO3;;Forbruk;Reservert;17.03.2021;28.02.2026;21/00006;5
+;Industri;;Magnus Tennøe;Sør Rogaland og Agder;Fagrafjell;;Norsk Stein Tau;Lnett AS;;NO2;;Forbruk;Reservert;27.05.2024;31.12.2024;25/02312;5
+;Industri;;Hans Olav Ween;Sogn og Sunnmøre;Høyanger;;Vest Resirkulering;Linja AS;;NO3;;Forbruk;Reservert;16.11.2025;30.03.2027;23/01141;5
+;Datasenter;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;;Svelgen Property AS;Linja AS;;NO3;;Forbruk;Reservert;08.03.2023;30.03.2026;23/00867;4,8
+;Oppdrettsnæring;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Kolsvik;;Eco Seafood;Tensio AS;;NO4;;Forbruk;Reservert;06.03.2025;31.08.2026;25/02022;4,4
+;Oppdrettsnæring;;Christopher Aarnseth Ruud;Midt;Namsos;;ECO Seafood AS;Tensio AS;;NO3;;Forbruk;Reservert;01.11.2025;31.08.2026;24/01507;4,4
+;Datasenter;;Geir Kåsa;Telemark og Vestfold;Rød;;WSC;Lede AS;;NO2;;Forbruk;Reservert;12.11.2020;30.06.2027;22/00506;4
+;Oppdrettsnæring;;Hans Olav Ween;Sogn og Sunnmøre;Moskog;;Bulandet Miljøfisk;Linja AS;;NO3;;Forbruk;Reservert;24.10.2021;30.12.2025;21/00441;4
+;Industri;;Lars Erik Johansen;Nord;Melbu;;Børøya;Noranett Hadsel AS;;NO4;;Forbruk;Reservert;06.02.2023;01.08.2027;22/00686;4
+;Transport;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Kobbvatnet;;STATENS VEGVESEN;Kystnett As;;NO4;;Forbruk;Reservert;;31.12.2028;25/02503;3,5
+;Oppdrettsnæring;;Hans Olav Ween;Sogn og Sunnmøre;Moskog;;EWOS AS;Linja AS;;NO3;;Forbruk;Reservert;21.09.2023;30.04.2026;23/00868;3
+;Industri;;Hans Olav Ween;Sogn og Sunnmøre;Høyanger;;Hydro Aluminium AS;Linja AS;;NO3;;Forbruk;Reservert;21.08.2018;29.11.2026;21/00223;3
+;Transport;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Kolsvik;;Brønnøy Kalk;Linea AS;;NO4;;Forbruk;Reservert;12.03.2025;29.06.2026;24/01655;2,5
+;Datasenter;;Christopher Aarnseth Ruud;Midt;Åfjord;;Storespeed AS;Tensio AS;;NO3;;Forbruk;Reservert;14.11.2025;30.01.2026;24/01506;2,2
+;Oppdrettsnæring;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Nedre Røssåga;;Nordland Settefisk;Linea AS;;NO4;;Forbruk;Reservert;09.02.2024;31.12.2025;22/00716;2,2
+;Industri;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Kolsvik;;Sømna Biogaass;Linea AS;;NO4;;Forbruk;Reservert;09.02.2024;30.03.2027;22/00713;2
+;Datasenter;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Salten transformatorstasjon;;Bluebite;Arva AS;;NO4;;Forbruk;Reservert;30.06.2023;30.12.2025;21/00347;1
+23/01091;Offshore vind;;Geir Kåsa;Sør Rogaland og Agder;Kvinesdal;;Ventyr;VENTYR SNII AS;;NO2;;Produksjon;Reservert;07.10.2024;30.12.2030;;1400
+23/01037;Vann;;Hans Olav Ween;Hallingdal og Ringerike;Aurland1;;Hafslund Eco Vannkraft AS;Hafslund Kraft As;;NO5;;Produksjon;Reservert;06.03.2025;31.12.2031;;620
+24/01591;Vann;;Christopher Aarnseth Ruud;Midt;Aura;;;Statkraft Energi As;;NO3;;Produksjon;Reservert;18.12.2024;31.12.2032;;520
+23/01090;Offshore vind;;Magnus Tennøe;Bergen og Haugalandet;Håvik;;Havvindaktører;Energidepartementet;;NO2;;Produksjon;Reservert;30.12.2022;30.12.2030;;500
+23/00949;Vann;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Nore 1;;STATKRAFT ENERGI AS;Statkraft Energi As;;NO5;;Produksjon;Reservert;19.03.2025;30.06.2031;;290
+22/00745;Vind;;Magnus Tennøe;Sør Rogaland og Agder;Bjerkreim;;Statkraft;Lnett AS;;NO2;;Produksjon;Reservert;;30.12.2028;;260
+24/01760;Vann;;Magnus Tennøe;Bergen og Haugalandet;Blåfalli;;SUNNHORDLAND KRAFTLAG AS;Sunnhordland Kraftlag As;;NO2;;Produksjon;Reservert;28.10.2024;22.10.2029;;185
+23/01433;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Halden;;Landinfra Energy Norway AS;Elvia As;;NO1;;Produksjon;Reservert;16.06.2025;29.06.2028;;166
+23/01388;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;Landinfra Energy Norway AS;Elvia As;;NO1;;Produksjon;Reservert;17.06.2025;04.06.2028;;165
+24/01505;Vind;;Christopher Aarnseth Ruud;Midt;Namsos;;NTE Energi AS;Tensio AS;;NO3;;Produksjon;Reservert;;30.06.2030;;150
+24/01907;Vind;;Magnus Tennøe;Bergen og Haugalandet;Midtfjellet;;Midtfjellet Vindkraft AS;Midtfjellet Vindkraft AS;;NO2;;Produksjon;Reservert;02.12.2018;30.12.2030;;150
+24/01482;Vann;;Lars Erik Johansen;Nord;Alta krv;;Statkraft Energi;Statkraft Energi As;;NO4;;Produksjon;Reservert;10.04.2025;31.05.2026;;120
+21/00076;Vind;;Lars Erik Johansen;Nord;Varangerbotn;;Raggovidda 3;Barents Nett As;;NO4;;Produksjon;Reservert;12.08.2021;01.10.2034;;103,4
+24/01656;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;Landinfra Energy Norway AS;Elvia As;;NO1;;Produksjon;Reservert;24.06.2025;04.06.2028;;101
+21/00202;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;;Hydro Energi As;Linja AS;;NO5;;Produksjon;Reservert;28.11.2023;29.03.2029;;99
+23/00845;Vann;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;Hafslund Kraft AS;Elvia As;;NO1;;Produksjon;Reservert;09.04.2025;30.12.2029;;85
+23/00945;Solkraft;;Geir Kåsa;Telemark og Vestfold;Rød;;Energeia AS;Lede AS;;NO2;;Produksjon;Reservert;26.11.2023;29.06.2028;;85
+23/01033;Vann;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Hemsil 2;;Hafslund Kraft AS;Hafslund Kraft As;;NO5;;Produksjon;Reservert;21.02.2024;31.12.2028;;83
+23/00987;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Ålfoten;;SFE produksjon/Firdakraft;Linja AS;;NO3;;Produksjon;Reservert;13.06.2024;29.09.2027;;82
+23/00846;Vann;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;Hafslund Kraft AS;Elvia As;;NO1;;Produksjon;Reservert;07.02.2025;31.12.2029;;80
+24/01637;Vann;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Nes;;Hafslund Kraft AS;Hafslund Kraft As;;NO1;;Produksjon;Reservert;15.06.2025;31.08.2029;;80
+23/01103;Vind;;Lars Erik Johansen;Nord;Skaidi;;GoliatVind AS;Lucerna AS;;NO4;;Produksjon;Reservert;02.09.2024;31.10.2028;;75
+22/00481;Vind;;Magnus Tennøe;Bergen og Haugalandet;Håvik;;Norwegian Offshore Wind AS / METCentre;Fagne AS;;NO2;;Produksjon;Reservert;29.09.2022;30.12.2028;;72,7
+21/00216;Vind;;Lars Erik Johansen;Nord;Varangerbotn;;Hamnefjellet 2;Barents Nett As;;NO4;;Produksjon;Reservert;02.12.2020;01.10.2034;;68
+25/01959;Solkraft;;Heidi Hellesvik Ringstad;Telemark og Vestfold;Flesaker;;HAFSLUND MAGNORA SOL AS;Glitre Nett AS;;NO1;;Produksjon;Reservert;17.09.2025;28.09.2029;;68
+24/01560;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;HybridTech Fjeld Solkraftverk AS;Elvia As;;NO1;;Produksjon;Reservert;25.05.2025;29.06.2028;;55,8
+25/01926;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;HybridTech AS;Elvia As;;NO1;;Produksjon;Reservert;25.05.2025;30.03.2028;;55,8
+22/00725;Vind;;Christopher Aarnseth Ruud;Midt;Nea;;Stokkfjellet Vindkraft;Tensio AS;;NO3;;Produksjon;Reservert;25.05.2023;31.10.2028;;54
+24/01577;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;;Pyur Energy AS;Lede AS;;NO2;;Produksjon;Reservert;20.11.2024;31.10.2026;;51
+21/00267;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;;Offerdal Kraftverk AS;Linja AS;;NO5;;Produksjon;Reservert;31.08.2023;28.12.2028;;45
+21/00271;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Rana;;STATKRAFT ENERGI AS;Statkraft Energi As;;NO4;;Produksjon;Reservert;21.12.2018;30.12.2025;;45
+24/01567;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Skagerak Kraft AS;Lede AS;;NO2;;Produksjon;Reservert;20.11.2024;30.09.2026;;41
+23/01405;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vardal;;Solgrid AS;Elvia As;;NO1;;Produksjon;Reservert;10.01.2024;30.03.2027;;40
+24/01800;Vann;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Hadeland;;Viul Kraft AS;Glitre Nett AS;;NO1;;Produksjon;Reservert;24.03.2025;01.01.2029;;40
+24/01549;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;HAFSLUND MAGNORA SOL AS;Elvia As;;NO1;;Produksjon;Reservert;22.08.2025;29.06.2028;;38
+24/01768;Solkraft;;Geir Kåsa;Telemark og Vestfold;Hof;;HAFSLUND MAGNORA SOL AS;Lede AS;;NO2;;Produksjon;Reservert;09.04.2025;30.06.2028;;34,5
+21/00470;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Rana;;MIP Miljøkraft;Linea AS;;NO4;;Produksjon;Reservert;06.08.2024;31.12.2030;;30
+24/01532;Vind;;Christopher Aarnseth Ruud;Midt;Snilldal;;STATKRAFT ENERGI AS;Tensio AS;;NO3;;Produksjon;Reservert;21.08.2025;;;30
+25/01985;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Kobbvatnet;;STATKRAFT ENERGI AS;Statkraft Energi As;;NO4;;Produksjon;Reservert;15.06.2025;30.10.2026;;30
+22/00510;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Sogndal;;Sognekraft AS;Sygnir AS;;NO5;;Produksjon;Reservert;15.09.2022;31.08.2025;;29
+23/01135;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Halden;;Aneo AS;Elvia As;;NO1;;Produksjon;Reservert;12.12.2023;29.06.2028;;27,5
+23/00942;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;HAFSLUND MAGNORA SOL AS;Lede AS;;NO2;;Produksjon;Reservert;26.11.2023;30.06.2025;;26,5
+23/00839;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vardal;;Energeia AS;Elvia As;;NO1;;Produksjon;Reservert;10.01.2024;30.12.2026;;26,3
+23/01305;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;Solgrid AS;Elvia As;;NO1;;Produksjon;Reservert;22.08.2025;30.12.2026;;26,3
+24/01569;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;;S.D. Cappelen Skoger;Lede AS;;NO2;;Produksjon;Reservert;20.11.2024;31.12.2026;;24
+24/01570;Solkraft;;Geir Kåsa;Telemark og Vestfold;Rød;;Energeia AS;Lede AS;;NO2;;Produksjon;Reservert;20.11.2024;07.01.2025;;23,7
+21/00210;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;;FORTE VANNKRAFT AS;Linja AS;;NO5;;Produksjon;Reservert;06.06.2024;28.05.2026;;23,5
+23/01398;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;HAFSLUND MAGNORA SOL AS;Elvia As;;NO1;;Produksjon;Reservert;09.04.2025;30.06.2028;;23
+25/02120;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;Landinfra Energy Norway AS;Elvia As;;NO1;;Produksjon;Reservert;17.06.2025;11.06.2028;;22
+25/02183;Vind;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;VINDR AS;Elvia As;;NO1;;Produksjon;Reservert;17.09.2025;31.12.2029;;21,6
+23/01247;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Aneo Renewables Norway;Lede AS;;NO2;;Produksjon;Reservert;12.02.2024;30.12.2027;;21
+23/00840;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Vardal;;Energeia AS;Elvia As;;NO1;;Produksjon;Reservert;10.01.2024;30.12.2026;;20
+23/01127;Vann;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;Hafslund Kraft AS;Elvia As;;NO1;;Produksjon;Reservert;15.05.2025;30.03.2028;;20
+24/01606;Solkraft;;Heidi Hellesvik Ringstad;Hallingdal og Ringerike;Sylling;;Pyur Energy AS;Glitre Nett AS;;NO1;;Produksjon;Reservert;17.09.2025;28.06.2028;;20
+24/01884;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;;Pyur Energy AS;Lede AS;;NO2;;Produksjon;Reservert;11.02.2025;29.09.2027;;20
+25/01936;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;Solgrid AS;Elvia As;;NO1;;Produksjon;Reservert;27.10.2025;30.12.2028;;20
+25/02152;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;HAFSLUND MAGNORA SOL AS;Elvia As;;NO1;;Produksjon;Reservert;17.09.2025;30.12.2029;;20
+24/01576;Solkraft;;Geir Kåsa;Telemark og Vestfold;Rød;;Skagerak Kraft AS;Lede AS;;NO2;;Produksjon;Reservert;20.11.2024;30.09.2027;;19
+24/01698;Vann;;Geir Kåsa;Sør Rogaland og Agder;Honna;;Å ENERGI VANNKRAFT AS;Glitre Nett AS;;NO2;;Produksjon;Reservert;22.01.2025;30.12.2028;;19
+23/01423;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;HAFSLUND MAGNORA SOL AS;Elvia As;;NO1;;Produksjon;Reservert;27.10.2025;30.03.2028;;18,8
+25/02261;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Svartisen;;BLÅFALL AS;Arva AS;;NO4;;Produksjon;Reservert;18.11.2025;30.03.2029;;18,2
+23/01078;Vind;;Magnus Tennøe;Bergen og Haugalandet;Lindås;;General Electric;BKK AS;;NO5;;Produksjon;Reservert;22.08.2023;31.03.2028;;18
+23/01006;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Nedre Røssåga;;Hywer;Linea AS;;NO4;;Produksjon;Reservert;09.09.2024;29.09.2029;;17,5
+24/01780;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;;HAFSLUND MAGNORA SOL AS;Lede AS;;NO2;;Produksjon;Reservert;11.02.2025;30.09.2027;;17
+24/01583;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;SOLUTVIKLING AS;Elvia As;;NO1;;Produksjon;Reservert;22.08.2025;30.03.2031;;16
+23/01035;Vann;;Hans Olav Ween;Hallingdal og Ringerike;Borgund;;ØSTFOLD ENERGI AS;Sygnir AS;;NO5;;Produksjon;Reservert;15.02.2024;29.06.2026;;15,5
+24/01615;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;HAFSLUND MAGNORA SOL AS;Elvia As;;NO1;;Produksjon;Reservert;22.08.2025;30.03.2028;;15,5
+23/01403;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;Solgrid AS;Elvia As;;NO1;;Produksjon;Reservert;22.08.2025;30.12.2030;;13,78
+23/01013;Termisk kraft;;Magnus Tennøe;Bergen og Haugalandet;Sauda;;Eramet;Aktieselskapet Saudefaldene;;NO2;;Produksjon;Reservert;07.03.2025;;;13,7
+23/00832;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;SOLGRID ØRJE AS;Elvia As;;NO1;;Produksjon;Reservert;09.11.2023;29.09.2026;;13,6
+23/01183;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Pyur Energy AS;Lede AS;;NO2;;Produksjon;Reservert;26.11.2023;29.06.2030;;13,3
+23/01186;Solkraft;;Geir Kåsa;Telemark og Vestfold;Rød;;Pyur Energy AS;Lede AS;;NO2;;Produksjon;Reservert;26.11.2023;29.09.2027;;13,3
+23/01218;Solkraft;;Geir Kåsa;Telemark og Vestfold;Rød;;Hydro Rein AS;Lede AS;;NO2;;Produksjon;Reservert;20.11.2024;02.07.2027;;13
+24/01469;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;;Pyur Energy AS;Lede AS;;NO2;;Produksjon;Reservert;20.11.2024;31.08.2025;;12,7
+24/01771;Solkraft;;Geir Kåsa;Telemark og Vestfold;Hof;;HAFSLUND MAGNORA SOL AS;Lede AS;;NO2;;Produksjon;Reservert;09.04.2025;29.09.2029;;12,3
+23/01150;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;;Solgrid AS;Lede AS;;NO2;;Produksjon;Reservert;26.11.2023;29.09.2026;;12
+24/01709;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;STORMVIND AS;Elvia As;;NO1;;Produksjon;Reservert;28.08.2025;29.06.2028;;12
+24/01533;Vann;;Lars Erik Johansen;Nord;Skjomen;;STATKRAFT ENERGI AS;Statkraft Energi As;;NO4;;Produksjon;Reservert;16.04.2024;30.11.2027;;11
+24/01649;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Pyur Energy AS;Lede AS;;NO2;;Produksjon;Reservert;20.11.2024;30.09.2026;;11
+24/01902;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;Pyur Energy AS;Elvia As;;NO1;;Produksjon;Reservert;22.08.2025;30.12.2027;;11
+24/01905;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Halden;;Pyur Energy AS;Elvia As;;NO1;;Produksjon;Reservert;24.06.2025;29.06.2029;;11
+25/02011;Vann;;Lars Erik Johansen;Nord;Bardufoss Transformatorstasjon;;STATKRAFT ENERGI AS;Arva AS;;NO4;;Produksjon;Reservert;18.02.2025;28.10.2027;;10,2
+23/01164;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Differ Energy AS;Lede AS;;NO2;;Produksjon;Reservert;26.11.2023;30.12.2026;;10
+23/01165;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Differ Energy AS;Lede AS;;NO2;;Produksjon;Reservert;12.02.2024;30.12.2027;;10
+23/01243;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Differ Energy AS;Lede AS;;NO2;;Produksjon;Reservert;20.11.2024;30.11.2026;;10
+24/01518;Solkraft;;Geir Kåsa;Telemark og Vestfold;Hof;;Pyur Energy AS;Lede AS;;NO2;;Produksjon;Reservert;20.11.2024;30.06.2025;;10
+24/01727;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;;Skagerak Kraft AS;Lede AS;;NO2;;Produksjon;Reservert;11.02.2025;30.09.2027;;10
+24/01694;Solkraft;;Geir Kåsa;Sør Rogaland og Agder;Kristiansand;;SOLKRAFT SØR AS;Glitre Nett AS;;NO2;;Produksjon;Reservert;25.05.2025;29.09.2025;;9,99
+24/01697;Solkraft;;Geir Kåsa;Sør Rogaland og Agder;Kvinesdal;;Fred. Olsen Renewables AS;Glitre Nett AS;;NO2;;Produksjon;Reservert;25.05.2025;30.03.2027;;9,99
+23/01008;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Marka;;Miljøkraft Helgeland / MIP Miljøkraft;Linea AS;;NO4;;Produksjon;Reservert;06.08.2024;31.12.2027;;9,2
+25/02262;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Svartisen;;BLÅFALL AS;Arva AS;;NO4;;Produksjon;Reservert;18.11.2025;30.03.2029;;9,2
+24/01470;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Differ Energy AS;Lede AS;;NO2;;Produksjon;Reservert;20.11.2024;30.11.2027;;9
+24/01603;Solkraft;;Magnus Tennøe;Bergen og Haugalandet;Stord;;Bømlo kraftnett;Fagne AS;;NO2;;Produksjon;Reservert;02.09.2024;30.06.2026;;9
+23/01238;Vann;;Lars Erik Johansen;Nord;Kilbotn;;CADRE AS;Noranett AS;;NO4;;Produksjon;Reservert;26.11.2023;30.11.2026;;8,6
+23/01431;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;Solgrid AS;Elvia As;;NO1;;Produksjon;Reservert;17.09.2025;30.12.2028;;8,4
+23/01184;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Pyur Energy AS;Lede AS;;NO2;;Produksjon;Reservert;26.11.2023;29.06.2030;;8,2
+23/01167;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Differ Energy AS;Lede AS;;NO2;;Produksjon;Reservert;26.11.2023;30.03.2028;;8
+23/01168;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Greenstat Energy AS;Lede AS;;NO2;;Produksjon;Reservert;26.11.2023;30.12.2026;;8
+23/01193;Vann;;Lars Erik Johansen;Nord;Kvandal;;Foldvik Kraftverk;Noranett AS;;NO4;;Produksjon;Reservert;26.11.2023;30.11.2026;;7,8
+23/01409;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Hasle;;Differ Energy AS;Elvia As;;NO1;;Produksjon;Reservert;18.06.2025;30.12.2026;;7,56
+23/01185;Solkraft;;Geir Kåsa;Telemark og Vestfold;Rød;;Løvenskiold Fossum Kraft;Lede AS;;NO2;;Produksjon;Reservert;26.11.2023;29.09.2025;;7,5
+24/01695;Solkraft;;Geir Kåsa;Sør Rogaland og Agder;Kvinesdal;;LISTER NYSKAPING AS;Glitre Nett AS;;NO2;;Produksjon;Reservert;25.05.2025;30.03.2027;;7,5
+24/01785;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;Differ Energy AS;Elvia As;;NO1;;Produksjon;Reservert;22.08.2025;29.09.2028;;7,5
+23/00862;Vann;;Hans Olav Ween;Hallingdal og Ringerike;Aurland2;;Forte;Hafslund Kraft As;;NO5;;Produksjon;Reservert;28.11.2023;29.04.2026;;7,2
+22/00721;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Trofors;;Hattfjelldal Kraft;Linea AS;;NO4;;Produksjon;Reservert;06.08.2024;30.12.2025;;7,1
+23/01390;Vann;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Frogner;;Glomma Kraftproduksjon AS;Elvia As;;NO1;;Produksjon;Reservert;22.08.2025;30.03.2029;;7
+24/01778;Solkraft;;Geir Kåsa;Telemark og Vestfold;Rød;;HAFSLUND MAGNORA SOL AS;Lede AS;;NO2;;Produksjon;Reservert;09.04.2025;23.07.2027;;7
+25/02264;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Svartisen;;BLÅFALL AS;Arva AS;;NO4;;Produksjon;Reservert;18.11.2025;30.03.2029;;6,9
+24/01523;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;HAFSLUND MAGNORA SOL AS;Elvia As;;NO1;;Produksjon;Reservert;27.10.2025;31.12.2026;;6,6
+25/01987;Solkraft;;Geir Kåsa;Telemark og Vestfold;Rød;;Hafslund Magnora AS;Lede AS;;NO2;;Produksjon;Reservert;09.04.2025;30.06.2028;;6,6
+24/01693;Solkraft;;Geir Kåsa;Sør Rogaland og Agder;Kristiansand;;SOLKRAFT SØR AS;Glitre Nett AS;;NO2;;Produksjon;Reservert;25.05.2025;30.03.2026;;6,5
+23/01429;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;Solgrid AS;Elvia As;;NO1;;Produksjon;Reservert;27.10.2025;30.12.2029;;6,2
+24/01779;Solkraft;;Geir Kåsa;Telemark og Vestfold;Rød;;HAFSLUND MAGNORA SOL AS;Lede AS;;NO2;;Produksjon;Reservert;09.04.2025;30.06.2028;;6,1
+24/01883;Vann;;Christopher Aarnseth Ruud;Helgeland og Salten;Kolsvik;;Kvernelva Kraft AS;Tensio AS;;NO4;;Produksjon;Reservert;30.05.2025;02.09.2026;;6,1
+24/01483;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;;Klive AS;Elvia As;;NO1;;Produksjon;Reservert;08.04.2025;30.12.2027;;6
+24/01692;Solkraft;;Geir Kåsa;Sør Rogaland og Agder;Kvinesdal;;SMÅKRAFTKONSULT AS;Glitre Nett AS;;NO2;;Produksjon;Reservert;25.05.2025;29.06.2027;;6
+25/01937;Solkraft;;Heidi Hellesvik Ringstad;Oslo, Akershus og Østfold;Tegneby;;Solgrid AS;Elvia As;;NO1;;Produksjon;Reservert;26.10.2025;29.09.2028;;6
+22/00751;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Fortun;;Småkraft under Breheim Nett;Linja AS;;NO5;;Produksjon;Reservert;17.02.2019;30.12.2027;;5,7
+22/00752;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Leirdøla;;;Sygnir AS;;NO5;;Produksjon;Reservert;19.02.2018;29.11.2023;;5,6
+22/00726;Vann;;Christopher Aarnseth Ruud;Midt;Aura;;Grønnkraft AS;Tensio AS;;NO3;;Produksjon;Reservert;03.04.2024;31.12.2027;;5,5
+23/01009;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Kolsvik;;Forte Vannkraft;Linea AS;;NO4;;Produksjon;Reservert;06.08.2024;30.06.2025;;5,5
+23/01242;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Differ Energy AS;Lede AS;;NO2;;Produksjon;Reservert;12.02.2024;29.06.2027;;5,5
+25/02263;Vann;;Ingvild Grøtterud Birkeland;Helgeland og Salten;Svartisen;;BLÅFALL AS;Arva AS;;NO4;;Produksjon;Reservert;18.11.2025;30.03.2029;;5,5
+24/01679;Vann;;Geir Kåsa;Sør Rogaland og Agder;Brokke;;Å ENERGI VANNKRAFT AS;Glitre Nett AS;;NO2;;Produksjon;Reservert;17.12.2024;29.09.2028;;5,4
+25/02254;Vann;;Magnus Tennøe;Bergen og Haugalandet;Saurdal;;SMÅKRAFT AS;Fagne AS;;NO2;;Produksjon;Reservert;11.11.2025;31.12.2028;;5,28
+24/01821;Solkraft;;Geir Kåsa;Telemark og Vestfold;Tveiten;;Pyur Energy AS;Lede AS;;NO2;;Produksjon;Reservert;09.04.2025;30.06.2025;;5,1
+21/00189;Vann;;Hans Olav Ween;Hallingdal og Ringerike;Aurland2;;Clemens As;Hafslund Kraft As;;NO5;;Produksjon;Reservert;01.11.2022;29.06.2027;;5
+24/01772;Solkraft;;Geir Kåsa;Telemark og Vestfold;Grenland;;Greenstat Energy AS;Lede AS;;NO2;;Produksjon;Reservert;11.02.2025;30.09.2026;;5
+23/01039;Solkraft;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;;Innlandet Fornybar Måna AS;Elvia As;;NO1;;Produksjon;Reservert;08.04.2025;30.12.2025;;4,5
+24/01795;Vann;;Hans Olav Ween;Sogn og Sunnmøre;Ørsta;;Tussa Energi AS;Linja AS;;NO3;;Produksjon;Reservert;06.03.2025;29.01.2026;;4
+24/01484;Vann;;Heidi Hellesvik Ringstad;Innlandet;Rendalen;;Njord Vannkraft AS;Elvia As;;NO1;;Produksjon;Reservert;08.04.2025;30.12.2025;;2,3

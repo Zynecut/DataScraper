@@ -1,13 +1,15 @@
-# Statnett PowerBI Data Scraper
+# Multi-Query PowerBI Data Scraper
 
 ## Overview
-Complete PowerBI data scraper that extracts Statnett grid reservation data with **100% accuracy** using proper R bitset reconstruction.
+Advanced PowerBI data scraper that processes multiple queries from bash cURL files with **100% accuracy** using R-bitset reconstruction.
 
-## 🎯 Key Results
-- **✅ 195/195 records extracted** (100% complete)
-- **✅ 100% business type accuracy** (195/195 matches with fasit.csv)
-- **✅ 100% capacity accuracy** (195/195 matches)  
-- **✅ 99% case number accuracy** (193/195 matches)
+## 🎯 Key Features
+- **✅ Multi-Query Processing**: Process 4 different PowerBI queries simultaneously
+- **✅ Bash cURL Parser**: Extract payloads and headers directly from bash cURL files
+- **✅ R-Bitset Reconstruction**: Handle PowerBI's complex binary data encoding (100% accuracy)
+- **✅ Dynamic Column Discovery**: Automatically detect column names from PowerBI descriptors
+- **✅ European CSV Format**: Semicolon delimiters, Norwegian date formatting
+- **✅ Master CSV Generation**: Combined output with Segment and DataType columns
 
 ## 🚀 Quick Start
 
@@ -19,8 +21,8 @@ python main.py
 # Fetch fresh data from PowerBI API
 python main.py --fresh
 
-# Run accuracy tests
-python test.py
+# Custom workspace
+python main.py --workspace /path/to/workspace
 ```
 
 ### Output

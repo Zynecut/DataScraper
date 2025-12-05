@@ -14,3 +14,13 @@ venv/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Data files
+*.json
+
+# Folders starting with "backup" (e.g., backup-20251205)
+backup*/
+
+# Allow "backup*" folders under data/
+# !data/**/backup*/
+# !data/**/backup*/**
